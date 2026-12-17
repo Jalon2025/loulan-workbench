@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-18 01:00（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-18 04:59（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-18 01:00",
-  "generatedAt": "2026-12-17T17:00:03.701Z",
+  "updated": "2026-12-18 04:59",
+  "generatedAt": "2026-12-17T20:59:28.363Z",
   "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-18 01:00（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-18 04:59（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -31,12 +31,22 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/043/786.htm"
         },
         {
+          "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+          "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一",
+          "source": "公开新闻源",
+          "date": "2026-12-17 15:57",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html"
+        },
+        {
           "title": "澎湃 OS 4.0.100.1 Beta 测试版推送，小米 18 Fold「传奇一瞬」、「调色盘」上线",
           "summary": "12-17 23:37 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
           "date": "2026-12-17 15:37",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/043/782.htm"
         },
@@ -69,16 +79,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/043/776.htm"
-        },
-        {
-          "title": "莲花全球首款超混 SUV 超跑车型 For Me Scura 开启交付，限量 66 台",
-          "summary": "IT之家 12 月 17 日消息，莲花中国今天宣布，全新 For Me Scura 陆续开始交付，首批已抵达全国门店。该车是莲花集团全球首款超混 SUV 车型，官方指导价 66.8 万元， 全球限量发售 66 台 。 IT之家了解到，该车型采用哑光灰车漆搭配碳纤维外观组件，内饰采用黑红双色真皮材质，",
-          "source": "公开新闻源",
-          "date": "2026-12-17 15:05",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/043/775.htm"
         },
         {
           "title": "工信部《道路机动车辆生产企业及产品公告》",
@@ -201,6 +201,16 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "我国光学信息处理和二元光学领域的主要奠基人之一金国藩院士逝世，享年 97 岁",
+          "summary": "IT之家 12 月 18 日消息，清华大学昨晚对外发布讣告，中国工程院院士、我国著名的光学工程专家、教育家，我国光学仪器、光学信息处理和二元光学领域的主要奠基人之一，清华大学精密仪器系教授金国藩同志，因病医治无效，于 2026 年 12 月 17 日 19 时 10 分在北京逝世， 享年 97 岁 ",
+          "source": "公开新闻源",
+          "date": "2026-12-17 17:37",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/043/787.htm"
+        },
+        {
           "title": "美光 6 亿美元牵手 Wolfspeed，联合开发 300mm 碳化硅方案",
           "summary": "IT之家 12 月 17 日消息，美光与 Wolfspeed 今日宣布一项总额 6 亿美元 （IT之家注：现汇率约合 40.27 亿元人民币） 的多年期战略合作，其中包含 2 亿美元 （现汇率约合 13.42 亿元人民币） 股权投资 ，旨在推进下一代半导体技术、加速面向 AI 数据中心的创新，并强化",
           "source": "公开新闻源",
@@ -216,7 +226,7 @@ window.WB_NEWS = {
           "source": "36氪",
           "date": "2026-12-17 12:04",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://36kr.com/newsflashes/4116268360255746?f=rss"
         },
@@ -249,16 +259,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.tmtpost.com/8244707.html"
-        },
-        {
-          "title": "爱奇艺拟20合1反向拆股，争取满足纳斯达克1美元合规门槛",
-          "summary": "爱奇艺实施反向ADS拆股，技术性保上市，难改基本面",
-          "source": "公开新闻源",
-          "date": "2026-12-17 04:53",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.tmtpost.com/8243751.html"
         },
         {
           "title": "中汽研 · 灯具检测、认证与评价口径",
@@ -301,12 +301,22 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/043/786.htm"
         },
         {
+          "title": "刚刚，Anthropic 整活 Harness，发现删掉 80% 提示词后，Agent 却越来越聪明",
+          "summary": "1000 个 Agent 自建五张 SQL 协作表，共享任务与工作笔记，完成证明的输出 Token 仅为此前方案的三分之一。 作者丨 郑佳美 编辑丨岑 峰 刚刚，Anthropic 公开了一个很大胆的实验：他们把 1000 个 Agent 放进同一个任务环境，不给它们现成的协作平台，让它们自己建立一",
+          "source": "公开新闻源",
+          "date": "2026-12-17 15:57",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.leiphone.com/category/ai/hQNzaxaePg1yrYaL.html"
+        },
+        {
           "title": "曝鸿海子公司近百颗英伟达 B200 芯片失窃，涉事员工已被羁押",
           "summary": "IT之家 12 月 17 日消息，据《日经亚洲》今日报道，鸿海集团旗下 AI 服务器制造商工业富联子公司鸿佰科技解雇了数名涉嫌参与英伟达 B200 芯片盗窃事件的员工，涉案芯片数量达到近百颗。 鸿海表示，鸿佰科技在发现货运数据存在异常、并观察到包括生产线员工在内的多名员工行为可疑后，启动内部调查并报",
           "source": "公开新闻源",
           "date": "2026-12-17 15:55",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/043/784.htm"
         },
@@ -339,16 +349,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/043/778.htm"
-        },
-        {
-          "title": "AI 伪造“张家界大峡谷玻璃桥坍塌”案宣判，被告获刑八个月",
-          "summary": "IT之家 12 月 17 日消息，据央视今日报道，湖南张家界市慈利县人民法院对利用 AI 造谣“张家界大峡谷玻璃桥坍塌”一案宣判。被告人马某某犯编造、故意传播虚假信息罪，被判处有期徒刑八个月。 2026 年 4 月 26 日，一则“湖南张家界大峡谷玻璃桥垮塌”短视频在某视频平台发布后引发关注。视频显",
-          "source": "公开新闻源",
-          "date": "2026-12-17 15:08",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/043/776.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
