@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-19 01:07（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-19 05:15（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-19 01:07",
-  "generatedAt": "2026-12-18T17:07:13.470Z",
+  "updated": "2026-12-19 05:15",
+  "generatedAt": "2026-12-18T21:15:12.042Z",
   "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-19 01:07（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-19 05:15（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -291,6 +291,16 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+          "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 To",
+          "source": "公开新闻源",
+          "date": "2026-12-18 16:46",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/345.htm"
+        },
+        {
           "title": "苹果限制账号换区",
           "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使",
           "source": "公开新闻源",
@@ -306,7 +316,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-18 15:22",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.solidot.org/story?sid=86207"
         },
@@ -339,16 +349,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/339.htm"
-        },
-        {
-          "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
-          "summary": "12-18 23:02 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-18 15:02",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/338.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
@@ -551,6 +551,16 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
+          "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 To",
+          "source": "公开新闻源",
+          "date": "2026-12-18 16:46",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/345.htm"
+        },
+        {
           "title": "Linux Mint 27 释出",
           "summary": "12-18 23:22 发布 · 由「Solidot」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
@@ -566,7 +576,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-18 15:12",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/339.htm"
         },
@@ -599,16 +609,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/303.htm"
-        },
-        {
-          "title": "视频大模型，一年跑进决赛圈",
-          "summary": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
-          "source": "公开新闻源",
-          "date": "2026-12-18 11:31",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.tmtpost.com/8245860.html"
         },
         {
           "title": "国家知识产权局 · 审查指南与政策口径",
