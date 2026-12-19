@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-19 23:58（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-20 03:30（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-19 23:58",
-  "generatedAt": "2026-12-19T15:58:12.817Z",
+  "updated": "2026-12-20 03:30",
+  "generatedAt": "2026-12-19T19:30:27.058Z",
   "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-19 23:58（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-20 03:30（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -131,16 +131,6 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/044/605.htm"
         },
         {
-          "title": "基座模型时代，地平线筑起技术底座",
-          "summary": "近两年，智能驾驶是国内汽车市场的一大增长点。 2026年前十月，国内L2级及以上智驾乘用车销量达1068.96万辆，渗透率达到72.39%。高阶智驾也在加速向主流价格带渗透，今年7-10月，10万—15万元车型的城区NOA渗透率从9%提升至14.3%。 随着城区NOA等功能逐渐普及，车企之间的功能差",
-          "source": "公开新闻源",
-          "date": "2026-12-19 13:33",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html"
-        },
-        {
           "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
           "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能",
           "source": "公开新闻源",
@@ -169,6 +159,16 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://36kr.com/newsflashes/4118780136542217?f=rss"
+        },
+        {
+          "title": "装了啥：少数派编辑部的年度应用",
+          "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+          "source": "公开新闻源",
+          "date": "2026-12-19 07:59",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://sspai.com/prime/story/zhuanglesha-261219"
         },
         {
           "title": "懂车帝销量榜 · 按级别 / 能源形式查月度零售",
@@ -291,12 +291,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "中国开始允许大学师生合规访问 Google 等网站",
+          "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务",
+          "source": "公开新闻源",
+          "date": "2026-12-19 17:09",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86213"
+        },
+        {
+          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+          "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生",
+          "source": "公开新闻源",
+          "date": "2026-12-19 17:02",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86212"
+        },
+        {
+          "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+          "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了",
+          "source": "公开新闻源",
+          "date": "2026-12-19 15:40",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/632.htm"
+        },
+        {
           "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
           "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交",
           "source": "公开新闻源",
           "date": "2026-12-19 15:31",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/630.htm"
         },
@@ -306,7 +336,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-19 15:19",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/628.htm"
         },
@@ -319,36 +349,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/627.htm"
-        },
-        {
-          "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
-          "summary": "IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。 据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（d",
-          "source": "公开新闻源",
-          "date": "2026-12-19 14:50",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/616.htm"
-        },
-        {
-          "title": "先马推出平头哥 M2 MAX 海景房机箱：270° 无立柱设计，189 元",
-          "summary": "IT之家 12 月 19 日消息，先马平头哥 M2 MAX 海景版白色机箱已于京东开售，定价为 189 元。 这款机箱采用紧凑横向收窄设计，机身尺寸为 436×210×480mm，兼容立式 ATX、MATX、ITX 多种规格主板。机箱采用无立柱全景设计，实现 270° 超宽幅视野，正面与侧面玻璃形成",
-          "source": "公开新闻源",
-          "date": "2026-12-19 14:37",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/614.htm"
-        },
-        {
-          "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
-          "summary": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行， IT之家荣获 2026 年度「最佳体验打磨奖」 ！ IT之家 App 开发者 王志（大魔导） 登上领奖台，看看这帅气的面庞，用心做好产品的都是大帅哥。[",
-          "source": "公开新闻源",
-          "date": "2026-12-19 14:35",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/613.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
@@ -581,12 +581,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "中国开始允许大学师生合规访问 Google 等网站",
+          "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务",
+          "source": "公开新闻源",
+          "date": "2026-12-19 17:09",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86213"
+        },
+        {
+          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
+          "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生",
+          "source": "公开新闻源",
+          "date": "2026-12-19 17:02",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86212"
+        },
+        {
+          "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
+          "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了",
+          "source": "公开新闻源",
+          "date": "2026-12-19 15:40",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/632.htm"
+        },
+        {
           "title": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证",
           "summary": "IT之家 12 月 19 日消息，微软于当地时间 12 月 18 日在官方博客发文，宣布将调整 Windows 驱动程序的签名与认证要求。 从 2027 年下半年开始，所有面向零售版 Windows 设备发布的正式驱动程序，都必须通过硬件实验室工具包（HLK）测试，并获得 Windows 硬件兼容性",
           "source": "公开新闻源",
           "date": "2026-12-19 11:16",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/590.htm"
         },
@@ -596,7 +626,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-19 10:59",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/588.htm"
         },
@@ -609,36 +639,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.tmtpost.com/8246373.html"
-        },
-        {
-          "title": "米哈游高明静谈 AI 创作：始终是辅助工具，无法取代人的灵感与判断",
-          "summary": "IT之家 12 月 19 日消息，据扬子晚报，12 月 17 日，2026 年度游戏行业精选案例成果交流会在上海市西岸国际会展中心举行。 本次游戏论坛上，AI 一词出现的频率很高，谈及 AI 技术在游戏研发中的应用变化，米哈游公共事务总监高明静表示，前些年 AI 更多停留在概念层面与单点工具属性，如",
-          "source": "公开新闻源",
-          "date": "2026-12-19 10:04",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/548.htm"
-        },
-        {
-          "title": "AI三巨头转向：阿里、腾讯、字节拟缩减多年内存采购合同并压价",
-          "summary": "三家公司正与三星、SK海力士重新谈判，寻求缩减此前已签多年期合同中的采购数量",
-          "source": "公开新闻源",
-          "date": "2026-12-19 09:23",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.tmtpost.com/8245322.html"
-        },
-        {
-          "title": "没有验证，AI 的猜想永远只是猜想",
-          "summary": "12-19 15:44 发布 · 由「钛媒体」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-19 07:44",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.tmtpost.com/8246464.html"
         },
         {
           "title": "国家知识产权局 · 审查指南与政策口径",
