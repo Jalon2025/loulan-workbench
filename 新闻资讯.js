@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-19 05:15（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-19 08:45（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-19 05:15",
-  "generatedAt": "2026-12-18T21:15:12.042Z",
+  "updated": "2026-12-19 08:45",
+  "generatedAt": "2026-12-19T00:45:57.351Z",
   "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-19 05:15（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-19 08:45（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -21,64 +21,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "Epic 喜加一：《速速上菜！》游戏免费领取",
-          "summary": "IT之家 12 月 19 日消息，Epic 今日送出的游戏是《速速上菜！》，限免截至 12 月 20 日 0:00。 领取链接： 《速速上菜！》 IT之家附《速速上菜！》游戏简介： 快拉上你的“最佳损友”来《速速上菜》开餐厅啦！ 速速上菜！将混乱厨房和餐厅管理的元素与战略规划和发展相结合，使玩家得以",
+          "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
+          "summary": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。 公开信息显示， Orlen 是中东欧地区最大的综合能源集团 ，业务涵盖油气开采、炼油、石化、",
           "source": "公开新闻源",
-          "date": "2026-12-18 16:05",
+          "date": "2026-12-19 00:28",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/044/344.htm"
+          "url": "https://www.ithome.com/1/044/373.htm"
         },
         {
-          "title": "苹果限制账号换区",
-          "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使",
+          "title": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充",
+          "summary": "IT之家 12 月 19 日消息，开发者 @itspdfu 今天（12 月 19 日）在 X 平台发布推文，爆料称在 iOS 27.4 首个 Beta 开发者预览版中， 苹果公司正在优化 iPhone Duo 的密码自动填充体验。 当前 iPhone Duo 在使用密码自动填充时，需要分两步操作。自",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:36",
+          "date": "2026-12-19 00:23",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86208"
+          "url": "https://www.ithome.com/1/044/371.htm"
         },
         {
-          "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-          "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表",
+          "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池",
+          "summary": "IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据， 发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。 IT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:16",
+          "date": "2026-12-19 00:12",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/341.htm"
+          "url": "https://www.ithome.com/1/044/368.htm"
         },
         {
-          "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-          "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。",
+          "title": "会计发票管理平台 FreshBooks 遭黑客入侵，公司临时关闭云端系统及移动平台 App",
+          "summary": "12-19 08:05 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:13",
+          "date": "2026-12-19 00:05",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/340.htm"
+          "url": "https://www.ithome.com/1/044/367.htm"
         },
         {
-          "title": "地平线星空 Starry 6P 舱驾融合芯片与咖咖虾量产落地，全新风云 T9L 全球首搭",
-          "summary": "12-18 23:02 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
+          "title": "A 卡用户先别急着更新：AMD 26.12.1 显卡驱动曝 Bug，刷视频卡成 PPT、画面还鬼畜循环",
+          "summary": "IT之家 12 月 19 日消息，科技媒体 Wccftech 昨日（12 月 18 日）发布博文，报道称部分用户反馈安装 AMD 于 12 月 16 日发布的 Adrenalin 26.12.1 驱动之后，在播放视频时出现“卡成 PPT、鬼畜循环”等严重问题。 在 26.12.1 驱动更新中，AMD",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:02",
+          "date": "2026-12-19 00:00",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/338.htm"
+          "url": "https://www.ithome.com/1/044/365.htm"
         },
         {
-          "title": "任天堂 12 月 22 日首次揭晓《塞尔达传说》真人电影画面，2027 年 4 月 30 日上映",
-          "summary": "IT之家 12 月 18 日消息，任天堂今晚宣布，将于当地时间 12 月 22 日举行《塞尔达传说》真人电影特别直面会，届时将首次公开电影画面，让观众一窥真人电影呈现的海拉鲁世界。 据任天堂介绍，本次发布会将展示电影相关影像，但官方尚未明确这些内容究竟是正式预告片，还是电影正片片段。按照公布的时间，",
+          "title": "Valve 优化 Steam 客户端，无需连接互联网也可以切换至 Steam 离线模式",
+          "summary": "IT之家 12 月 19 日消息，Valve 本周为 Steam 客户端推送更新，主要重点改进了离线模式功能。允许用户快速切换至 Steam 离线模式。 作为参考，用户需要在联网状态下主动选择“进入离线模式”（Go Offline）按钮。而更新后，用户可以直接在启动游戏前快速切换至离线模式，便于游戏",
           "source": "公开新闻源",
-          "date": "2026-12-18 14:50",
+          "date": "2026-12-18 23:59",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/334.htm"
+          "url": "https://www.ithome.com/1/044/364.htm"
         },
         {
           "title": "工信部《道路机动车辆生产企业及产品公告》",
@@ -111,12 +111,32 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "原岚图汽车董事长卢放履新，出任东风本田董事长",
+          "summary": "IT之家 12 月 19 日消息，东风本田旗下“东本传播”公众号 18 日发文披露，卢放已出任东风本田董事长。 当天，东风本田汽车有限公司六届八次董事会、东风本田汽车有限公司一届六次股东会、东风本田汽车销售有限公司二届六次董事会在武汉召开，其中提到， 公司董事长卢放主持会议 ，副董事长五十岚雅行（视",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:26",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/358.htm"
+        },
+        {
+          "title": "《007：初露锋芒》销量突破 500 万份，IO Interactive 官宣游戏续作正式进入开发阶段",
+          "summary": "IT之家 12 月 19 日消息，IO Interactive 与亚马逊米高梅影业（Amazon MGM Studios）联合宣布，《007：初露锋芒（007 First Light）》续作目前已经进入开发阶段，新作将在前作基础上进一步拓展游戏内容，延续全球冒险的电影化叙事风格，并带来更多令人印象深",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:03",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/351.htm"
+        },
+        {
           "title": "价格腰斩仍无人接盘：北京现代沧州工厂第七次挂牌，底价降至 7.78 亿元",
           "summary": "IT之家 12 月 18 日消息，北京产权交易所官网显示，北京现代汽车有限公司沧州分公司名下土地使用权、地上建（构）筑物及相关设备等资产再度挂牌转让，转让底价 7.78 亿元，信息披露期自 2026 年 12 月 18 日至 12 月 24 日。这已是该资产自 2026 年 10 月以来连续第七轮挂",
           "source": "公开新闻源",
           "date": "2026-12-18 13:05",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/316.htm"
         },
@@ -126,7 +146,7 @@ window.WB_NEWS = {
           "source": "36氪",
           "date": "2026-12-18 12:53",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://36kr.com/newsflashes/4117731859501060?f=rss"
         },
@@ -139,26 +159,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/302.htm"
-        },
-        {
-          "title": "华境汽车与宁德时代、时代电服将建设第三代巧克力换电站，首款车型 2027 年第二季度亮相",
-          "summary": "IT之家 12 月 18 日消息，华境 S 五座版 SUV 今晚上市，超级置换价 17.68 万元起。华境汽车方面透露，华境与宁德时代、时代电服达成全面换电战略合作，三方加快推进， 在华境专属体验中心全面建设第三代巧克力换电站 。 IT之家注意到，上汽通用五菱与宁德时代 12 月 1 日正式签署全面",
-          "source": "公开新闻源",
-          "date": "2026-12-18 11:40",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/295.htm"
-        },
-        {
-          "title": "沃尔沃宣布 14.28 亿元出售成都工厂给吉利并继续以代工方式在该厂生产，还将与吉利组建合资企业共同运营比利时根特工厂",
-          "summary": "IT之家 12 月 18 日消息，沃尔沃汽车今日宣布，将其位于中国成都的制造工厂出售给吉利汽车旗下间接子公司浙江豪情汽车制造有限公司，交易价格为 14.28 亿元人民币。交易完成后，成都工厂将由吉利汽车运营，沃尔沃汽车则依据代工协议继续在该工厂生产汽车。 沃尔沃汽车表示，此次交易旨在精简其在中国的生",
-          "source": "公开新闻源",
-          "date": "2026-12-18 11:16",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/263.htm"
         },
         {
           "title": "美团2026酒吧指南发布：中国酒吧融入本土特色，长出自己的性格",
@@ -201,12 +201,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元",
+          "summary": "IT之家 12 月 19 日消息，美国特拉华州联邦法院近日推翻了一项针对苹果公司的 1.107 亿美元 （IT之家注：现汇率约合 7.43 亿元人民币） 专利侵权赔偿判决，但维持了苹果侵犯西班牙企业 TOT Power Control 专利的认定。这意味着，尽管苹果仍被认定存在专利侵权行为，但最终需",
+          "source": "公开新闻源",
+          "date": "2026-12-19 00:23",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/370.htm"
+        },
+        {
+          "title": "三星 16 英寸 Googlebook 安卓笔记本曝光，额定 60.6Wh 电池",
+          "summary": "IT之家 12 月 19 日消息，科技媒体 SamMobile 昨日（12 月 18 日）发布博文，通过挖掘贸易清单数据， 发现了三星 Googlebook 笔记本的踪迹，共有 14 英寸和 16 英寸两种规格。 IT之家注：Googlebook 笔记本建立在安卓技术栈上，并结合了 ChromeOS",
+          "source": "公开新闻源",
+          "date": "2026-12-19 00:12",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/368.htm"
+        },
+        {
+          "title": "Valve 开发者再为 AMD GCN 1.0 架构带来驱动更新，改善 HD 7000 / RX 200 系列显卡 Vulkan 支持能力",
+          "summary": "IT之家 12 月 19 日消息，据外媒 Tom’s Hardware 报道，Valve 开发者 Timur Kristóf 近日再次为已有 15 年历史的 AMD GCN 1.0 架构显卡带来驱动更新，进一步改善了部分 Radeon HD 7000 系列和 Radeon RX 200 系列显卡的 ",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:21",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/357.htm"
+        },
+        {
           "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
           "summary": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SS",
           "source": "公开新闻源",
           "date": "2026-12-18 14:39",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/333.htm"
         },
@@ -216,7 +246,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-18 14:26",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/331.htm"
         },
@@ -229,36 +259,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/328.htm"
-        },
-        {
-          "title": "撼讯推出恶魔遗物典藏版 RX 9070 XT 显卡，背板隐藏 UV 感应纹样",
-          "summary": "IT之家 12 月 18 日消息，PowerColor（撼讯）今日发布 Red Devil 红魔遗物典藏版 AMD Radeon RX 9070 XT 16GB GDDR6 显卡。 在常规红魔设计之外，该显卡的背板装饰以象形文字为灵感的精细刻文。一般光线下，刻文与深色石纹设计融为一体；一旦以紫外光照",
-          "source": "公开新闻源",
-          "date": "2026-12-18 13:09",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/317.htm"
-        },
-        {
-          "title": "联洲国际更名为 Arqorem，旗下 TP-Link 品牌继续保留",
-          "summary": "IT之家 12 月 18 日消息，联洲国际（TP-Link Systems Inc.）今日宣布公司正式更名为 Arqorem Inc.。 据介绍，公司此次更名旨在体现对美国市场的长期承诺，以及业务从消费级网络设备向更多领域拓展的战略方向。更名后，TP-Link 仍将作为面向消费者的产品品牌保留，继续",
-          "source": "公开新闻源",
-          "date": "2026-12-18 12:48",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/312.htm"
-        },
-        {
-          "title": "新一代梅赛德斯-奔驰 S 级上市：Momenta R7 世界模型，101.60 万元起",
-          "summary": "IT之家 12 月 18 日消息，新一代梅赛德斯 - 奔驰 S 级轿车正式上市，共推出新一代 S 400 L 鎏金版与新一代 S 450 L 4MATIC 星铂版两款车型，厂商建议零售价分别为 101.60 万元 和 120.50 万元 。 IT之家注意到，新车采用发光设计的星徽立标，与标配发光格栅",
-          "source": "公开新闻源",
-          "date": "2026-12-18 12:35",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/309.htm"
         },
         {
           "title": "中汽研 · 灯具检测、认证与评价口径",
@@ -291,64 +291,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-          "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 To",
+          "title": "加油站刷卡瘫痪、客户数据面临泄露：波兰两大能源巨头先后遭遇网络攻击，政府启动危机应对机制",
+          "summary": "IT之家 12 月 19 日消息，据外媒 BleepingComputer 报道，波兰两家大型能源企业 Orlen 和 Tauron 近日先后遭遇网络攻击，导致部分业务运营受到影响，客户数据也可能遭到泄露。 公开信息显示， Orlen 是中东欧地区最大的综合能源集团 ，业务涵盖油气开采、炼油、石化、",
           "source": "公开新闻源",
-          "date": "2026-12-18 16:46",
+          "date": "2026-12-19 00:28",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/044/345.htm"
+          "url": "https://www.ithome.com/1/044/373.htm"
         },
         {
-          "title": "苹果限制账号换区",
-          "summary": "苹果中国官网发布了“更改 Apple 账户国家或地区”的新规定，将从 2027 年 1 月 21 日起实行。新规增加了 90 天的等待期。苹果称，如果你将国家或地区更改为中国大陆，或从中国大陆更改为其他国家或地区，那么临时前往其他国家或地区旅行时，你无需更改 Apple 账户的国家或地区，即可继续使",
+          "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+          "summary": "IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 。此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。 业界越来越担心，AI 可能削弱现有主流加密技术的安全性，促使科技公司加速转向后量子密码技术，以抵御高性能量子",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:36",
+          "date": "2026-12-19 00:24",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86208"
+          "url": "https://www.ithome.com/1/044/372.htm"
         },
         {
-          "title": "Linux Mint 27 释出",
-          "summary": "12-18 23:22 发布 · 由「Solidot」关键词自动聚合，点标题看原文全文",
+          "title": "填密码不用再戳屏幕确认，iOS 27.4 拟为苹果 iPhone Duo 带来“无感”自动填充",
+          "summary": "IT之家 12 月 19 日消息，开发者 @itspdfu 今天（12 月 19 日）在 X 平台发布推文，爆料称在 iOS 27.4 首个 Beta 开发者预览版中， 苹果公司正在优化 iPhone Duo 的密码自动填充体验。 当前 iPhone Duo 在使用密码自动填充时，需要分两步操作。自",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:22",
+          "date": "2026-12-19 00:23",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86207"
+          "url": "https://www.ithome.com/1/044/371.htm"
         },
         {
-          "title": "B站基于华为昇腾 NPU，完成 IndexTTS 2.5 语音模型原生训练",
-          "summary": "IT之家 12 月 18 日消息，哔哩哔哩今日介绍了此前已发布的多语言情感语音模型 IndexTTS 2.5，该模型的训练基于华为昇腾 NPU 实现。 该模型在 IndexTTS 2 的基础上，通过语义 codec 压缩、S2M 骨干升级、多语言建模和 GRPO 后训练，进一步兼顾多语言覆盖、情感表",
+          "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
+          "summary": "IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。 此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:16",
+          "date": "2026-12-19 00:15",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/341.htm"
+          "url": "https://www.ithome.com/1/044/369.htm"
         },
         {
-          "title": "调查显示超九成欧洲受访者支持放缓 AI 发展，仅 8% 认为不应牺牲发展速度",
-          "summary": "IT之家 12 月 18 日消息，据西班牙 IE 大学 17 日发布的《2026 年欧洲科技洞察》（European Tech Insights Report 2026）报告， 92% 的欧洲受访者认为应主动放缓 AI 发展速度 ，先落地社会层面的保护措施；仅 8% 认为不应为保护措施牺牲发展速度。",
+          "title": "会计发票管理平台 FreshBooks 遭黑客入侵，公司临时关闭云端系统及移动平台 App",
+          "summary": "12-19 08:05 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:13",
+          "date": "2026-12-19 00:05",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/340.htm"
+          "url": "https://www.ithome.com/1/044/367.htm"
         },
         {
-          "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
-          "summary": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。 据 D",
+          "title": "多伦多大学提醒教职工：应对潜在网络攻击，需做好随时离线办公的准备",
+          "summary": "IT之家 12 月 19 日消息，据彭博社今天（19 日）凌晨报道，全球对 AI 助长黑客攻击的担忧日益加剧，加拿大多伦多大学通知教职员工 提前打印重要文件 ，并做好 未来两个月随时离线工作 的准备，以防网络安全事件影响正常工作。 当地时间 17 日，多伦多大学分管教学项目的副教务长和分管科研的副校",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:12",
+          "date": "2026-12-19 00:01",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/339.htm"
+          "url": "https://www.ithome.com/1/044/366.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
@@ -421,12 +421,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "亚马逊与配送企业 Zipline 达成合作，2027 年起扩大美国市场无人机送货服务覆盖范围",
+          "summary": "IT之家 12 月 19 日消息，亚马逊宣布与无人机配送企业 Zipline 达成合作协议，计划从 2027 年起在美国扩大无人机配送服务覆盖范围。 此次合作可以看作是为亚马逊的物流网络增加一家外部配送合作伙伴。亚马逊目前采用自营物流与第三方配送服务相结合的模式，Zipline 将负责处理指定站点符",
+          "source": "公开新闻源",
+          "date": "2026-12-19 00:15",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/369.htm"
+        },
+        {
+          "title": "沿用 S26 方案：曝三星 Galaxy S27 全系手机无缘 LPDDR6 内存和 UFS 5.0 存储",
+          "summary": "IT之家 12 月 19 日消息，消息源 @i冰宇宙 昨日（12 月 18 日）发布微博，称包括 Galaxy S27 Ultra 旗舰手机在内， 三星 Galaxy S27 系列所有机型都将不会搭载 LPDDR6 内存和 UFS 5.0 存储。 根据微博配图，三星 Galaxy S27 系列将会沿",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:48",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/363.htm"
+        },
+        {
+          "title": "谷歌 Pixel 11a 手机曝光：Tensor G6 芯片、满电续航 36 小时、6.3 英寸屏幕",
+          "summary": "IT之家 12 月 19 日消息，网友 u/Alphabet_pasta 昨日（12 月 18 日）在 Reddit 社区发帖， 分享了一张在澳大利亚线下门店拍摄的互动展示屏照片，意外显示了谷歌 Pixel 11a 手机的规格信息。 IT之家附上相关截图如下： 根据页面信息显示，Pixel 11a ",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:17",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/355.htm"
+        },
+        {
           "title": "搭载 4 核 A78 瑞昱 RTD1501 处理器：Hardkernel 推出 ODROID-R1 单板计算机",
           "summary": "IT之家 12 月 18 日消息，韩国单板计算机 (SBC) 厂商 Hardkernel 当地时间 17 日宣布推出新品 ODROID-R1。这一型号长宽 90×72 (mm)， 搭载了相对少见的瑞昱 RTD1501 应用处理器 。 IT之家了解到，RTD1501 集成 4 核 Arm Cortex",
           "source": "公开新闻源",
           "date": "2026-12-18 14:53",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/335.htm"
         },
@@ -436,7 +466,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-18 14:14",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/330.htm"
         },
@@ -449,36 +479,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://36kr.com/newsflashes/4117672045367558?f=rss"
-        },
-        {
-          "title": "“香港高考”DSE 新规：考生不得佩戴智能眼镜进入考场",
-          "summary": "IT之家 12 月 18 日消息，香港考评局今日（18 日）出版 2027 年文凭试《考生手册》，同时公布推行一系列强化防作弊措施。 IT之家注：香港中学文凭考试（简称 DSE 或“文凭试”）是香港考试及评核局主办的公开考试，俗称“香港高考”，成绩受香港、内地及海外高校广泛认可。 其中， 考生不得在",
-          "source": "公开新闻源",
-          "date": "2026-12-18 10:47",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/256.htm"
-        },
-        {
-          "title": "铭瑄推出 Arc Pro B65 Super 32G Turbo 专业显卡，算力 226 TOPS",
-          "summary": "IT之家 12 月 18 日消息，铭瑄 (Maxsun) 今日宣布推出 Intel Arc Pro B65 Super 32G Turbo 专业显卡。其 GPU 核心频率为 2.68GHz ， 提供 226 TOPS 的 INT8 AI 算力 ，功耗设定为 260W。 这款显卡 三维 267×111",
-          "source": "公开新闻源",
-          "date": "2026-12-18 10:39",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/253.htm"
-        },
-        {
-          "title": "长城魏牌 V8X / V9X EV 上市：搭载全球首款龙鳞甲混合固液超充电池，限时权益价 26.98 万元起",
-          "summary": "IT之家 12 月 18 日消息，魏牌 V9X 和 V8X EV 正式上市，其中魏牌 V8X EV 限时权益价 26.98 万元 ；魏牌 V9X EV 限时权益价 34.98 万元 。 两款新车在设计方面与在售的插电混动车型保持一致，亮点是 搭载全球首款龙鳞甲混合固液超充电池 。 据介绍，该电池采用",
-          "source": "公开新闻源",
-          "date": "2026-12-18 10:06",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/241.htm"
         },
         {
           "title": "国家标准全文公开系统 · 查现行有效版本",
@@ -508,15 +508,35 @@ window.WB_NEWS = {
       "icon": "🔬",
       "cadence": "30 分钟",
       "desc": "灯壳胶槽、干燥密封、光导材料与注塑缺陷，是结构仿真最常见的失效来源。",
-      "fresh": 1,
+      "fresh": 3,
       "items": [
+        {
+          "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+          "summary": "IT之家 12 月 19 日消息，据路透社报道，当地时间 18 日，OpenAI 披露，研究人员让自家 AI 工具代为开展实验时， 往往连 AI 做了哪些决定都说不清 ，其中甚至包括他们自己认为最重要的决定。 调查结果揭示了 AI 行业一个可能日益突出的问题。随着自主智能体承担越来越多的 AI 研发",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:40",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/362.htm"
+        },
+        {
+          "title": "曝三星 Galaxy S27 Pro 手机采用 S27 Ultra 同款 M16 OLED 面板和窄边框",
+          "summary": "IT之家 12 月 19 日消息，消息源 Lanzuk（yeux1122）昨日（12 月 18 日）在 Naver 博客爆料，援引韩国供应链消息称， 三星 Galaxy S27 Pro 有望采用与 Galaxy S27 Ultra 相同的 M16 OLED 面板，并配备超窄边框设计。 IT之家查询公",
+          "source": "公开新闻源",
+          "date": "2026-12-18 23:29",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/359.htm"
+        },
         {
           "title": "中国团队在高压下观测到 270 K 及以上的超导转变",
           "summary": "吉林大学两个科研团队在氢基超导研究领域取得新进展，均在高压条件下观测到 270K(约-3℃)及以上的超导转变，刷新了美德联合研究团队在 250K(约-23℃)温度下实现的 LaH10 超导纪录。超导材料能够实现电阻为零的电流传输，在能源输送、医疗设备和交通运输等领域具有重要应用价值。长期以来，科学家",
           "source": "公开新闻源",
           "date": "2026-12-17 15:31",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.solidot.org/story?sid=86198"
         },
@@ -551,64 +571,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "谷歌发布 Gemini Helium 模型：比 Hydrogen 更快更省，xhigh 编程速度最快达 2 倍",
-          "summary": "IT之家 12 月 19 日消息，谷歌推出 Gemini Helium 模型，主打高并发工作流、并行子智能体、日常复杂任务提供顶级智能水平，同时兼顾速度与效率。 该模型定价与上下文配置如下： 输入：每百万 Tokens 1.5 美元 （IT之家注：现汇率约合 10.1 元人民币） 输出：每百万 To",
+          "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+          "summary": "IT之家 12 月 19 日消息，当地时间 18 日，微软宣布，加快为旗下关键产品和服务 部署安全性更高的后量子加密技术 。此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。 业界越来越担心，AI 可能削弱现有主流加密技术的安全性，促使科技公司加速转向后量子密码技术，以抵御高性能量子",
           "source": "公开新闻源",
-          "date": "2026-12-18 16:46",
+          "date": "2026-12-19 00:24",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/044/345.htm"
+          "url": "https://www.ithome.com/1/044/372.htm"
         },
         {
-          "title": "Linux Mint 27 释出",
-          "summary": "12-18 23:22 发布 · 由「Solidot」关键词自动聚合，点标题看原文全文",
+          "title": "苹果在美国特拉华州 1.107 亿美元专利罚单被撤，法官改判仅需象征性支付 2 美元",
+          "summary": "IT之家 12 月 19 日消息，美国特拉华州联邦法院近日推翻了一项针对苹果公司的 1.107 亿美元 （IT之家注：现汇率约合 7.43 亿元人民币） 专利侵权赔偿判决，但维持了苹果侵犯西班牙企业 TOT Power Control 专利的认定。这意味着，尽管苹果仍被认定存在专利侵权行为，但最终需",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:22",
+          "date": "2026-12-19 00:23",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86207"
+          "url": "https://www.ithome.com/1/044/370.htm"
         },
         {
-          "title": "OpenCode 母公司推出开源免费 PDF 编辑器 Darkline：基于 Rust 开发，支持 Windows、macOS 多平台",
-          "summary": "IT之家 12 月 18 日消息，OpenCode 母公司 Anomaly 今日宣布推出免费 PDF 阅读与编辑工具 Darkline 并开源，支持 macOS、Windows、Linux 和 Web 平台，同时提供命令行工具（CLI）和 MCP 服务，方便开发者及 AI Agent 调用。 据 D",
+          "title": "多伦多大学提醒教职工：应对潜在网络攻击，需做好随时离线办公的准备",
+          "summary": "IT之家 12 月 19 日消息，据彭博社今天（19 日）凌晨报道，全球对 AI 助长黑客攻击的担忧日益加剧，加拿大多伦多大学通知教职员工 提前打印重要文件 ，并做好 未来两个月随时离线工作 的准备，以防网络安全事件影响正常工作。 当地时间 17 日，多伦多大学分管教学项目的副教务长和分管科研的副校",
           "source": "公开新闻源",
-          "date": "2026-12-18 15:12",
+          "date": "2026-12-19 00:01",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/339.htm"
+          "url": "https://www.ithome.com/1/044/366.htm"
         },
         {
-          "title": "160 块 SSD 塞进 4U 机箱：超微电脑推出 Petascale 全闪服务器，最高支持 20PB 原始容量",
-          "summary": "IT之家 12 月 18 日消息，超微电脑（Supermicro）于当地时间 12 月 17 日宣布面向 AI 数据中心领域推出新款 Petascale 全闪存存储服务器，支持在一台 4U 机箱中提供最高 20PB 的原始容量。 据超微官方介绍，这款服务器最多支持 160 块 U.2 NVMe SS",
+          "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+          "summary": "IT之家 12 月 19 日消息，OpenAI 昨日（12 月 18 日）发布博文，报告称 公司内部的 AI 智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。 IT之家附上相关截图如下： 研究分析了 4 月 1 日至 11 月 30 日期间的 15 万个内部上下文窗口。结果显示",
           "source": "公开新闻源",
-          "date": "2026-12-18 14:39",
+          "date": "2026-12-18 22:54",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/333.htm"
+          "url": "https://www.ithome.com/1/044/347.htm"
         },
         {
-          "title": "OPPO：国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆，呈阶梯式快速增长态势",
-          "summary": "IT之家 12 月 18 日消息，OPPO 闪充生态大会今日在东莞滨海湾举行。 IT之家获悉，截至 2026 年 12 月， 国内搭载 OPPO 闪充专利技术的汽车已超 4000 万辆 。 官方称该数据 呈阶梯式快速增长态势 ，并有望在中国车企出海、海外头部车企标配的带动下，迎来更强劲的发展势头。 ",
+          "title": "因审核工作积压，Valve 叫停 Steam 平台第三方游戏试玩活动申请",
+          "summary": "IT之家 12 月 19 日消息，Valve 上月底宣布取消原定于 2027 年 2 月举办的 Steam 新品节（Steam Next Fest）。 然而，历史上新品节一直是中小型开发商展示作品、吸引玩家关注的重要渠道，Valve 此举导致许多团队不得不紧急调整游戏宣传和营销计划，也有部分团队选择",
           "source": "公开新闻源",
-          "date": "2026-12-18 13:14",
+          "date": "2026-12-18 22:54",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/319.htm"
+          "url": "https://www.ithome.com/1/044/350.htm"
         },
         {
-          "title": "支持 iPhone AVS + 华为 66W + 小米 67W：绿联 70W 快充头 99 → 75 元国补直降",
-          "summary": "绿联 70W 全协议快充头官方定价 99 元，尺寸 40.4*33*31mm，净重约 75g，非常小巧。 支持协议： PD3.2（苹果 AVS 至高 70W） 66W 华为超级快充 67W 小米澎湃有线秒充 QC3.0 PPS Apple 2.4A、FCP、SCP、AFC 等快充 今日京东国补后 仅",
+          "title": "股价暴涨 12% 创新高：Anthropic 市值冲破 2 万亿美元，跻身全球第七大上市公司",
+          "summary": "IT之家 12 月 19 日消息，AI 公司 Anthropic 股价本周五股价收盘上涨 12%，市值首次突破 2 万亿美元 （IT之家注：现汇率约合 13.43 万亿元人民币） 大关。这也是其股价连续六天上涨后的结果。 在美国东部时间 12 月 18 日周五 16 点（北京时间 12 月 19 日",
           "source": "公开新闻源",
-          "date": "2026-12-18 12:05",
+          "date": "2026-12-18 22:43",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/303.htm"
+          "url": "https://www.ithome.com/1/044/349.htm"
         },
         {
           "title": "国家知识产权局 · 审查指南与政策口径",
