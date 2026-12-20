@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-20 06:28（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-20 09:17（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-20 06:28",
-  "generatedAt": "2026-12-19T22:28:10.783Z",
-  "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-20 06:28（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "updated": "2026-12-20 09:17",
+  "generatedAt": "2026-12-20T01:17:51.745Z",
+  "stale": true,
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-20 09:17（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -21,64 +21,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
-          "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交",
-          "source": "公开新闻源",
-          "date": "2026-12-19 15:31",
+          "title": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市",
+          "summary": "12月20日，比亚迪集团品牌及公关处总经理李云飞发文称，比亚迪Ti7（方程豹钛7）将于明年2月中旬在澳洲上市，目前Ti7全球销量接近40万台。（界面新闻）",
+          "source": "36氪",
+          "date": "2026-12-20 01:09",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/044/630.htm"
+          "url": "https://36kr.com/newsflashes/4119870523330562?f=rss"
         },
         {
-          "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
-          "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。 今年 5 月，特斯拉确认将在 202",
-          "source": "公开新闻源",
-          "date": "2026-12-19 15:19",
+          "title": "正牌官网也会藏“毒”？国家安全部提示",
+          "summary": "国家安全部微信公众号发文，近日，有攻击者利用网站优化平台Optimizely的漏洞，向BBC、CNN、汇丰银行、Zoom、宜家等178个机构的官网注入了恶意代码。这些网站的服务器并未被攻破，但恶意脚本却随着网站正常调用的第三方服务，进入了用户的浏览器。链上交易记录显示，攻击者的钱包已收到多笔加密货币",
+          "source": "36氪",
+          "date": "2026-12-20 01:02",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/044/629.htm"
+          "url": "https://36kr.com/newsflashes/4119863955738887?f=rss"
         },
         {
-          "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
-          "summary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东 神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX RTX 5070Ti",
-          "source": "公开新闻源",
-          "date": "2026-12-19 15:19",
+          "title": "三次中止审核后植物医生撤回主板IPO申请，启动上市至今已近10年",
+          "summary": "12月18日，深交所官网显示，北京植物医生化妆品股份有限公司（简称“植物医生”）主板IPO撤单。深交所发布的《关于终止对北京植物医生化妆品股份有限公司首次公开发行股票并在主板上市审核的决定》显示，植物医生提交了撤回首次公开发行股票并在主板上市的申请文件，保荐人也同步提交了撤销申请。根据《深圳证券交易",
+          "source": "36氪",
+          "date": "2026-12-20 01:01",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/628.htm"
+          "url": "https://36kr.com/newsflashes/4119863084339456?f=rss"
         },
         {
-          "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
-          "summary": "12-19 23:10 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
+          "title": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+          "summary": "IT之家 12 月 20 日消息，据彭博社报道，澳大利亚内政部证实遭到网络攻击，成为这场席卷该国、规模空前的黑客攻击潮中迄今受波及最引人注目的政府机构。 澳大利亚内政部当地时间周日在其官网发布声明称，此次攻击影响了“少量非核心在线服务”。“在调查持续进行期间，内政部已暂时关闭部分在线表单和门户网站。",
           "source": "公开新闻源",
-          "date": "2026-12-19 15:10",
+          "date": "2026-12-20 00:59",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/627.htm"
+          "url": "https://www.ithome.com/1/044/662.htm"
         },
         {
-          "title": "华为鸿蒙平台适配游戏超 3.6 万款，玩家渗透率超 50%、付费率提升超 35%",
-          "summary": "IT之家 12 月 19 日消息，2026 鸿蒙游戏行业论坛 12 月 17 日在上海举行，由华为游戏中心主办。 据华为披露，截至 2026 年 11 月底，搭载 HarmonyOS 5 及以上的终端设备数已突破 1 亿。鸿蒙平台适配游戏突破 36000 款，超过 1000 家游戏厂商参与生态共建。",
+          "title": "为什么汽车上的塑料件越来越多？",
+          "summary": "但这项替代能否守住安全边界，取决于这批零件在经历十年载荷、蠕变与环境老化后，是否依然保留足够的碰撞承载余量。",
           "source": "公开新闻源",
-          "date": "2026-12-19 14:59",
+          "date": "2026-12-20 00:54",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/617.htm"
+          "url": "https://www.tmtpost.com/8246815.html"
         },
         {
-          "title": "华为鸿蒙 HarmonyOS 再度颁奖，IT之家大魔导上台",
-          "summary": "IT之家 12 月 19 日消息，华为鸿蒙 Meet WITH HarmonyOS 圈层开发者年度论坛于今日（12 月 19 日）在湖北武汉举行， IT之家荣获 2026 年度「最佳体验打磨奖」 ！ IT之家 App 开发者 王志（大魔导） 登上领奖台，看看这帅气的面庞，用心做好产品的都是大帅哥。[",
-          "source": "公开新闻源",
-          "date": "2026-12-19 14:35",
+          "title": "苹果招聘Siri智能体建模工程师",
+          "summary": "苹果位于美国加利福尼亚州库比蒂诺的 Siri 团队本周发布一则招聘信息截图，显示苹果公司正在寻求“机器学习研究工程师：Siri 智能体建模”（Machine Learning Research Engineer, Siri Agent Modeling）。 苹果在招聘介绍中表示，入职人员将参与定义 ",
+          "source": "36氪",
+          "date": "2026-12-20 00:30",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/613.htm"
+          "url": "https://36kr.com/newsflashes/4119832786571526?f=rss"
         },
         {
           "title": "工信部《道路机动车辆生产企业及产品公告》",
@@ -111,12 +111,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "比亚迪李云飞：Ti7将于明年2月中旬在澳洲上市",
+          "summary": "12月20日，比亚迪集团品牌及公关处总经理李云飞发文称，比亚迪Ti7（方程豹钛7）将于明年2月中旬在澳洲上市，目前Ti7全球销量接近40万台。（界面新闻）",
+          "source": "36氪",
+          "date": "2026-12-20 01:09",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://36kr.com/newsflashes/4119870523330562?f=rss"
+        },
+        {
+          "title": "为什么汽车上的塑料件越来越多？",
+          "summary": "但这项替代能否守住安全边界，取决于这批零件在经历十年载荷、蠕变与环境老化后，是否依然保留足够的碰撞承载余量。",
+          "source": "公开新闻源",
+          "date": "2026-12-20 00:54",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.tmtpost.com/8246815.html"
+        },
+        {
+          "title": "卡普空希望加快《鬼武者》系列新作推出节奏，玩家不用再等 20 年",
+          "summary": "IT之家 12 月 20 日消息，距离上一部正传作品问世整整 20 年后，《鬼武者》系列终于凭借《鬼武者：剑之道》迎来了正统续作。 目前，该作销量已突破 200 万份，这对卡普空以及《鬼武者》系列未来的发展而言，无疑都是好消息。如今，卡普空也透露了对该系列未来的设想，《鬼武者》有望迎来更多新作。 在",
+          "source": "公开新闻源",
+          "date": "2026-12-19 23:36",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/647.htm"
+        },
+        {
           "title": "马斯克：二手特斯拉价格正上涨，已停产的 Model S/X 未来或比新车还贵",
           "summary": "IT之家 12 月 19 日消息，特斯拉 CEO 马斯克今日发文称，二手特斯拉的价格正在快速上涨。其猜测，搭载 AI4 系统的 Model S 或 X 最终会超过其新车时的原价，因为它们已不再生产。一辆状况良好的原版特斯拉 Roadster 价格高于其新车价格。 今年 5 月，特斯拉确认将在 202",
           "source": "公开新闻源",
           "date": "2026-12-19 15:19",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/629.htm"
         },
@@ -126,7 +156,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-19 13:40",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/605.htm"
         },
@@ -139,36 +169,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.leiphone.com/category/transportation/8mI5VFtNh6QAShqJ.html"
-        },
-        {
-          "title": "北京人形发布最新款轮式人形机器人天轶 3.0，平均无故障工作时间达千小时级",
-          "summary": "IT之家 12 月 19 日消息，12 月 19 日，以 “ 万物生 ” 为主题的北京人形全球生态伙伴大会暨品牌焕新发布在北京北人亦创国际会展中心开幕，最新款轮式人形机器人天轶 3.0 发布。 产品定位上，天轶 3.0 面向工业制造、物流仓储、电力运检、科研实验等真实产业场景，主打高可靠性、强操作能",
-          "source": "公开新闻源",
-          "date": "2026-12-19 12:04",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/595.htm"
-        },
-        {
-          "title": "拒绝 Cookie 只是走过场？OpenDingo 实测 42% 的网站仍追踪、近半在确认前就已启动",
-          "summary": "IT之家 12 月 19 日消息，网站检测机构 OpenDingo 于 2026 年 11 月至 12 月从欧盟访问视角对 40,215 个网站进行了检测，并在其研究报告中指出，在显示 Cookie 横幅且确认“全部拒绝”点击生效的 9,260 个网站中， 41.9%（3,877 个）在用户拒绝后仍",
-          "source": "公开新闻源",
-          "date": "2026-12-19 10:29",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/567.htm"
-        },
-        {
-          "title": "纳斯达克100指数年度调整下周一生效：Anthropic、通用汽车等5家公司获纳入",
-          "summary": "纳斯达克公布纳斯达克100指数年度重组结果，Anthropic、通用汽车、希尔顿、金佰利和Medline将被纳入指数，Alnylam Pharmaceuticals、CoreWeave、DexCom、Microchip Technology和Old Dominion Freight Line将被剔除",
-          "source": "36氪",
-          "date": "2026-12-19 08:06",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://36kr.com/newsflashes/4118780136542217?f=rss"
         },
         {
           "title": "懂车帝销量榜 · 按级别 / 能源形式查月度零售",
@@ -201,12 +201,52 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "特斯拉美国警告超充站插队车主，多次违规或被限制使用繁忙站点",
+          "summary": "IT之家 12 月 20 日消息，特斯拉开始对在繁忙超级充电站插队的车主发出警告，如果屡次违规，他们可能会被限制使用这些充电站。 一名特斯拉车主晒出了自己在尚未轮到充电时就插枪充电后收到的警告。警告内容显示：“您在未加入等候队列的情况下进行了充电，当时您前面还有［具体车辆数］辆车在排队。多次违规可能",
+          "source": "公开新闻源",
+          "date": "2026-12-20 00:21",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/656.htm"
+        },
+        {
+          "title": "意大利最大独立律所确认数据泄露，黑客声称窃取收购协议草案等机密文件",
+          "summary": "IT之家 12 月 20 日消息，据彭博社报道，一个黑客组织声称，已从意大利知名律师事务所 Chiomenti 窃取机密文件。该律所曾为意大利多起规模最大的企业交易提供法律咨询服务。 这个自称“2027 Dataleaks”的黑客组织于当地时间周五晚间将 Chiomenti 列入其网站的受害者名单。",
+          "source": "公开新闻源",
+          "date": "2026-12-20 00:13",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/654.htm"
+        },
+        {
+          "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+          "summary": "IT之家 12 月 20 日消息，据外媒 The Information 报道，Anthropic 在当地时间周五进一步限制了旗下 AI 助手 Claude 帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖 Anthropic 技术的 AI 初创公司、投资者和研究人员不满。 批评者认",
+          "source": "公开新闻源",
+          "date": "2026-12-19 23:28",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/645.htm"
+        },
+        {
+          "title": "谷歌 DeepMind 研究员辞职：呼吁放缓 AI 研发，警告行业或酿成“AI 版切尔诺贝利事故”",
+          "summary": "IT之家 12 月 20 日消息，在 AI 技术突飞猛进、展现出巨大潜力的同时，越来越多的人发出警告，称这些系统可能在不久的将来迅速脱离人类的控制。如今，谷歌旗下 AI 实验室 DeepMind 的一名核心成员也加入了呼吁放缓 AI 研发步伐的行列。 尼尔 · 南达（Neel Nanda）此前是 D",
+          "source": "公开新闻源",
+          "date": "2026-12-19 23:24",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/643.htm"
+        },
+        {
           "title": "我国建成世界最大规模强流质子超导直线加速器，CiADS 超导直线加速器全线真空贯通",
           "summary": "IT之家 12 月 19 日消息，中国科学院近代物理研究所今日宣布，近日，国家重大科技基础设施加速器驱动嬗变研究装置（CiADS）建设迎来里程碑节点， 超导直线加速器顺利实现全线真空贯通 。 IT之家获悉，本次全线真空贯通， 标志着世界上最大规模的强流质子超导直线加速器建成 ，加速器所有超导加速单元",
           "source": "公开新闻源",
           "date": "2026-12-19 15:01",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/618.htm"
         },
@@ -216,49 +256,9 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-19 14:59",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/617.htm"
-        },
-        {
-          "title": "升级！北京日报智源GEO首批加入百度百科可信知识共建联盟",
-          "summary": "本次和百度百科的权威信源合作，是主流媒体赋能互联网知识平台、推进城市文化数字化传播的一次实践。未来北京日报将继续发挥自身内容与地理信息技术能力，挖掘北京老城街巷文化资源，以权威内容夯实网络知识底座，助力城市文脉线上传承。",
-          "source": "公开新闻源",
-          "date": "2026-12-19 13:32",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.tmtpost.com/8246775.html"
-        },
-        {
-          "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
-          "summary": "IT之家 12 月 19 日现场消息，全新 ET5T 今日在武汉举办的 NIO Day 2026 上正式亮相。相比现款车型，新车从车身尺寸到平台架构均发生了级别上的变化，定位由中型旅行车跃升为中大型旅行车。 全新 ET5T 将提供长续航豪华版、高性能签名版、等高线特别版三个版型，今晚 21:00 开",
-          "source": "公开新闻源",
-          "date": "2026-12-19 12:34",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/598.htm"
-        },
-        {
-          "title": "复旦大学把电池做成“面条”：吃下去就能给体内医疗设备供电，成果登 Science",
-          "summary": "IT之家 12 月 19 日消息，复旦大学彭慧胜院士、孙雪梅教授团队提出了一种“以吃供电”（eat-to-power）的全新体内供电策略，开发出一种柔性、可吞服、可降解的锌–金“电池面条”（B-noodle）。相关成果于 12 月 17 日发表在 Science 上。 这种电池直径仅为 1 mm，长",
-          "source": "公开新闻源",
-          "date": "2026-12-19 12:16",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/596.htm"
-        },
-        {
-          "title": "韩国公布 AI for All 上线三天数据：日均用户 203.3 万，三家企业瓜分 1700 亿韩元 GPU 补贴",
-          "summary": "IT之家 12 月 19 日消息，据首尔经济日报报道，韩国科学技术信息通信部 12 月 19 日表示，政府联合 SK 电讯、KT、Kakao 牵头三大财团共建的公共 AI 服务“AI for All”（“全民 AI”），自 12 月 15 日正式上线后三天内累计下载 120 万次， 日均用户 203",
-          "source": "公开新闻源",
-          "date": "2026-12-19 09:21",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/536.htm"
         },
         {
           "title": "中汽研 · 灯具检测、认证与评价口径",
@@ -291,64 +291,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "中国开始允许大学师生合规访问 Google 等网站",
-          "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务",
-          "source": "公开新闻源",
-          "date": "2026-12-19 17:09",
+          "title": "机构：中国AI核心产业规模将达2.1万亿元",
+          "summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务，三者在核心产业结构中的占比合计接近一半，具身智能整机及服务从样机进入批量出货。其中大模型服务占24%、行业软件与解决方案占20%、",
+          "source": "36氪",
+          "date": "2026-12-20 01:11",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86213"
+          "url": "https://36kr.com/newsflashes/4119873021071363?f=rss"
         },
         {
-          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-          "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生",
+          "title": "Edge AI Daily 早报（12月20日）",
+          "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增1",
           "source": "公开新闻源",
-          "date": "2026-12-19 17:02",
+          "date": "2026-12-20 01:11",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86212"
+          "url": "https://www.tmtpost.com/8246828.html"
         },
         {
-          "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
-          "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了",
+          "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+          "summary": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Clau",
           "source": "公开新闻源",
-          "date": "2026-12-19 15:40",
+          "date": "2026-12-20 01:06",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/632.htm"
+          "url": "https://www.ithome.com/1/044/664.htm"
         },
         {
-          "title": "《白银之城》就公测问题致歉并发放补偿：送自选五星与抽卡资源，华为鸿蒙适配与云游戏开发中",
-          "summary": "IT之家 12 月 19 日消息，《白银之城》官方今日发布致歉信，就游戏上线后的体验问题向玩家道歉，并公布补偿方案与多项优化计划。相关补偿已于 18:00 通过游戏内邮件发放。 此次发放的补偿包括【助手简历集 ·5 星】与【无心谜题集 ·5 星】各一份，领取条件为完成「焚尽灰姑娘」第一幕「旧识与新交",
+          "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+          "summary": "IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。 三星当地时间 12 月 17 日公布了这项研究成果。这项由三星提供",
           "source": "公开新闻源",
-          "date": "2026-12-19 15:31",
+          "date": "2026-12-20 01:06",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/630.htm"
+          "url": "https://www.ithome.com/1/044/663.htm"
         },
         {
-          "title": "神舟战神 T10 游戏本新增 i7-13650HX + RTX 5070Ti 配置：16GB 内存 +1TB SSD，首发 10999 元",
-          "summary": "IT之家 12 月 19 日消息，神舟电脑京东自营店新上架了一款搭载英特尔酷睿 i7-13650HX 处理器 + RTX 5070Ti 显卡的战神 T10 游戏本，定价为 10999 元。 京东 神舟（HASEE）战神 T10 16 英寸游戏本笔记本电脑 (i7-13650HX RTX 5070Ti",
-          "source": "公开新闻源",
-          "date": "2026-12-19 15:19",
+          "title": "三次中止审核后植物医生撤回主板IPO申请，启动上市至今已近10年",
+          "summary": "12月18日，深交所官网显示，北京植物医生化妆品股份有限公司（简称“植物医生”）主板IPO撤单。深交所发布的《关于终止对北京植物医生化妆品股份有限公司首次公开发行股票并在主板上市审核的决定》显示，植物医生提交了撤回首次公开发行股票并在主板上市的申请文件，保荐人也同步提交了撤销申请。根据《深圳证券交易",
+          "source": "36氪",
+          "date": "2026-12-20 01:01",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/628.htm"
+          "url": "https://36kr.com/newsflashes/4119863084339456?f=rss"
         },
         {
-          "title": "NEXON《洛奇英雄传：反抗命运》预告片发布：2027 年 1 月 7 日开启公测",
-          "summary": "12-19 23:10 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
+          "title": "澳大利亚遭遇空前网络攻击潮，内政部也未能幸免",
+          "summary": "IT之家 12 月 20 日消息，据彭博社报道，澳大利亚内政部证实遭到网络攻击，成为这场席卷该国、规模空前的黑客攻击潮中迄今受波及最引人注目的政府机构。 澳大利亚内政部当地时间周日在其官网发布声明称，此次攻击影响了“少量非核心在线服务”。“在调查持续进行期间，内政部已暂时关闭部分在线表单和门户网站。",
           "source": "公开新闻源",
-          "date": "2026-12-19 15:10",
+          "date": "2026-12-20 00:59",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/627.htm"
+          "url": "https://www.ithome.com/1/044/662.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
@@ -378,17 +378,29 @@ window.WB_NEWS = {
       "icon": "🧪",
       "cadence": "30 分钟",
       "desc": "Moldflow / Ansys / 3DEXPERIENCE 的版本更新与方法实践，关联注塑、结构与光学仿真。",
-      "fresh": 1,
+      "fresh": 0,
       "items": [
         {
-          "title": "高通宣布完成收购自动驾驶技术公司 aiMotive，扩充 Snapdragon Ride 技术组合",
-          "summary": "IT之家 12 月 19 日消息，高通于 12 月 15 日宣布，已完成对自动驾驶技术公司 aiMotive 的收购。此次交易将进一步扩充高通 Snapdragon Ride 高级驾驶辅助系统（ADAS）及自动驾驶技术组合，整合自动驾驶软件、仿真、数据处理和人工智能等技术能力。 IT之家注：aiMo",
-          "source": "公开新闻源",
-          "date": "2026-12-19 08:40",
+          "title": "SIMULIA R2026x FD03：注塑工程师角色支持 8–32 核并行",
+          "summary": "单任务可用令牌调用 8–32 CPU 核并并行跑多项仿真；新增局部 CVM 网格控制，可针对面、边、顶点定向加密，多相流支持继承已有结果做初始场。结构侧引入 GPU 显式动力学、默认开启欠约束检测。灯壳胶槽与厚壁光导的局部加密，能直接提升熔接痕与缩痕的预测精度。",
+          "source": "达索系统 / 智诚科技中文解读",
+          "date": "2026-07",
           "tag": "动态",
           "hot": true,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/529.htm"
+          "url": "https://www.ict.com.cn/SIMULIA/5628.html",
+          "live": false,
+          "stale": true
+        },
+        {
+          "title": "R2026x FD04：生成式虚拟孪生与可验证的代理模型",
+          "summary": "用机器学习基于高保真物理数据训练 Virtual Twin 行为模型，支持把预测结果与留白设计点的 FEA 结果对照验证、分析训练空间覆盖均匀性；新增子模型、分析步骤交互重排与 4K 云结果可视化。适合把反复跑的灯壳翘曲、热变形工况固化成秒级代理模型。",
+          "source": "达索系统 · SIMULIA 新版本说明",
+          "date": "2026",
+          "tag": "动态",
+          "hot": false,
+          "url": "https://akamai.3ds.com/products/simulia/3dexperience-simulia/latest-release",
+          "live": false,
+          "stale": true
         },
         {
           "title": "Autodesk Moldflow · 官方帮助与新功能",
@@ -396,9 +408,10 @@ window.WB_NEWS = {
           "source": "Autodesk Help",
           "date": "",
           "tag": "关注",
-          "hot": false,
+          "hot": true,
           "url": "https://help.autodesk.com/view/MFIA/2026/ENU/",
-          "live": false
+          "live": false,
+          "stale": true
         },
         {
           "title": "Ansys 官方博客 · 结构强度 / 模态 / 热-结构耦合",
@@ -408,7 +421,19 @@ window.WB_NEWS = {
           "tag": "关注",
           "hot": false,
           "url": "https://www.ansys.com/blog",
-          "live": false
+          "live": false,
+          "stale": true
+        },
+        {
+          "title": "Ansys Speos · 车灯光学仿真",
+          "summary": "配光、光导、面罩散射与杂散光/炫光分析，支持与 CAD 联动并对照法规配光屏评测。做光导齿形与面罩纹理方案时，把 Moldflow 的成型结果（缩痕、双折射）带入光学模型，比按理想几何算更接近实件表现。",
+          "source": "Ansys Optics",
+          "date": "",
+          "tag": "关注",
+          "hot": true,
+          "url": "https://www.ansys.com/products/optics/ansys-speos",
+          "live": false,
+          "stale": true
         }
       ]
     },
@@ -420,6 +445,16 @@ window.WB_NEWS = {
       "desc": "强标与型式认证是车灯方案的硬边界，冻结设计前必查。",
       "fresh": 6,
       "items": [
+        {
+          "title": "斯坦福大学研究：三星 Galaxy Watch 对中重度睡眠呼吸暂停的检出率达 94%",
+          "summary": "IT之家 12 月 20 日消息，智能手表日益先进的监测工具究竟有多可靠？斯坦福大学医学院的一项研究发现，在患有中重度睡眠呼吸暂停综合征的受试者中，三星 Galaxy Watch 成功识别出了其中 94% 的患者所表现出的相关症状。 三星当地时间 12 月 17 日公布了这项研究成果。这项由三星提供",
+          "source": "公开新闻源",
+          "date": "2026-12-20 01:06",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/044/663.htm"
+        },
         {
           "title": "为 AI Coding 而生：Anthropic 开源类 Rust 语言 Rattle，含 AnTT 定理证明器和 x86 形式化模型",
           "summary": "IT之家 12 月 19 日消息，Anthropic 于当地时间 12 月 17 日在 GitHub 上开源了一项名为 Rattle 的编程语言（仓库地址为 anthropics / rattle），目前仍处于预览状态。 据项目 README 介绍，Rattle 是一门类似 Rust 的依赖类型（d",
@@ -436,7 +471,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-19 14:25",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/044/611.htm"
         },
@@ -461,24 +496,14 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/044/604.htm"
         },
         {
-          "title": "神舟战神 S8 游戏本带回“i7-13700H + 16G + 500G + RTX 4060“规格，8399 元",
-          "summary": "IT之家 12 月 19 日消息，神舟战神 S8 游戏本重新上架了一款搭载英特尔酷睿 i7-13700H 处理器 + 16GB 内存 + 500GB 固态硬盘 + RTX 4060 显卡的版本，定价为 8399 元。 京东 神舟（HASEE）战神 S8 13 代酷睿 i7 15.6 英寸游戏本笔记本",
+          "title": "LG 电视固件包含针对评测网站的特别优化",
+          "summary": "电视评测网站 RTINGS 发现 LG、海信和 TCL 的固件中包含 RTINGS 相关内容，引发了电视机制造商修改代码以在 RTINGS 的基准测试中表现更好，但并没有改进真实使用场景下性能的疑问。特定优化被认为与抖动相关：电视视频的 fps 通常是 25，而电视机的刷新率通常是 60 Hz 的倍",
           "source": "公开新闻源",
-          "date": "2026-12-19 10:06",
+          "date": "2026-12-17 07:30",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/549.htm"
-        },
-        {
-          "title": "全系立减 1200+ 元：iPhone 18 Pro / Pro Max / Duo 京东 8758 元起",
-          "summary": "京东自营 iPhone 新品国补再降价，各款国补后均立减 1200+ 元，折后价格如下： iPhone 18 Pro Max 京东 iPhone 18 Pro Max 256GB 立减 1200+ 元 10999 → 9748 元 直达链接 京东 iPhone 18 Pro Max 512GB 立减",
-          "source": "公开新闻源",
-          "date": "2026-12-19 08:28",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/527.htm"
+          "url": "https://www.solidot.org/story?sid=86192"
         },
         {
           "title": "国家标准全文公开系统 · 查现行有效版本",
@@ -508,7 +533,7 @@ window.WB_NEWS = {
       "icon": "🔬",
       "cadence": "30 分钟",
       "desc": "灯壳胶槽、干燥密封、光导材料与注塑缺陷，是结构仿真最常见的失效来源。",
-      "fresh": 4,
+      "fresh": 3,
       "items": [
         {
           "title": "全新 ET5T 亮相蔚来 NIO Day 2026：升格中大型旅行轿车，采用 900V 架构、三激光雷达智驾",
@@ -521,22 +546,12 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/044/598.htm"
         },
         {
-          "title": "长光卫星：“吉星”宽幅 02C01 星将于近期在珠海附近海域发射",
-          "summary": "IT之家 12 月 19 日消息，12 月 19 日，长光卫星技术股份有限公司在吉林省航天信息产业园举行“吉星”宽幅 02C01 星的出征仪式。 据介绍，“吉星”宽幅 02C01 星是由长光卫星自主研制的光学遥感卫星，可为用户提供 150km 幅宽 的高清卫星影像产品，具备可批产、大幅宽、高分辨、高",
-          "source": "公开新闻源",
-          "date": "2026-12-19 09:07",
-          "tag": "动态",
-          "hot": true,
-          "live": true,
-          "url": "https://www.ithome.com/1/044/534.htm"
-        },
-        {
           "title": "中国古代寺庙认神指南",
           "summary": "说明：本文以中国古代雕塑、艺术史与历史文化为主要讨论对象，旨在介绍佛教造像的时代背景、艺术风格及图像辨识方法。文中涉及的佛教经典、人物与宗教观念，均作为理解古代艺术作品的历史材料加以引用，不代表对相关 ... 查看全文",
           "source": "公开新闻源",
           "date": "2026-12-19 07:45",
           "tag": "动态",
-          "hot": false,
+          "hot": true,
           "live": true,
           "url": "https://sspai.com/post/119975"
         },
@@ -581,64 +596,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "中国开始允许大学师生合规访问 Google 等网站",
-          "summary": "东南大学周五通过官网发布通知称，在上级网络安全和信息化部门的指导下，学校正式面向全校师生开放“国际学术资源访问通道”服务，可访问谷歌学术（Google Scholar）、谷歌邮箱（Gmail）、维基百科，以及其他和科研学术相关的 90 多个站点。根据公开资料，近千所中国高校已经接入“通道”。这项服务",
-          "source": "公开新闻源",
-          "date": "2026-12-19 17:09",
+          "title": "机构：中国AI核心产业规模将达2.1万亿元",
+          "summary": "赛迪顾问预计，2027年，中国人工智能核心产业规模将达到2.1万亿元左右，增长的来源发生置换。白润轩预计，增速最快的板块集中在大模型服务、智能体应用与具身智能整机及服务，三者在核心产业结构中的占比合计接近一半，具身智能整机及服务从样机进入批量出货。其中大模型服务占24%、行业软件与解决方案占20%、",
+          "source": "36氪",
+          "date": "2026-12-20 01:11",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86213"
+          "url": "https://36kr.com/newsflashes/4119873021071363?f=rss"
         },
         {
-          "title": "母亲起诉 Google，指控 Gemini 鼓励其女儿离家出走",
-          "summary": "美国马里兰州一位神经非典型高中生的母亲起诉 Google，指控其 AI 工具 Gemini 鼓励女儿 Kimora Dean 离家出走。诉状称，Kimora 原本学习成绩优异，从不惹麻烦，人际关系健康。然而在学校提供 Chromebook 笔电之后，她开始用 Gemini 辅助学习，并向它咨询个人生",
+          "title": "Edge AI Daily 早报（12月20日）",
+          "summary": "美国芯片管制延伸至远程算力核验，合规决定GPU商用。英伟达对华H20/H200许可未转化为收入，45亿美元费用与6000万美元营收反差显著。Anthropic自用约80%算力并以股权锁定人才。PJM警告数据中心接入限制，亚马逊推960兆瓦SMR核电。OpenAI安全汇报线回调，Codex研究决策增1",
           "source": "公开新闻源",
-          "date": "2026-12-19 17:02",
+          "date": "2026-12-20 01:11",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.solidot.org/story?sid=86212"
+          "url": "https://www.tmtpost.com/8246828.html"
         },
         {
-          "title": "OpenAI GPT-6.3 Astra 学会汽修了，听声就能修",
-          "summary": "12 月 19 日消息，万万没想到， 程序员还没来得及转行学汽修，AI 已经先学会了。 爽玩 GPT-6.3 Astra 的过程中，有海外网友把一段汽车异响录音扔给了它。仅凭汽车发出的异响，GPT-6.3 Astra 就判断出故障源于外侧等速万向节磨损。 完事儿 GPT-6.3 Astra 还手搓了",
+          "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+          "summary": "IT之家 12 月 20 日消息，Perplexity 本周推出了面向 Mac 用户的 AI 编程智能体 Perplexity for Engineering，同时为 Perplexity Mac 应用新增项目、技能及连接器导入功能，支持从 OpenAI Codex 和 Anthropic Clau",
           "source": "公开新闻源",
-          "date": "2026-12-19 15:40",
+          "date": "2026-12-20 01:06",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/632.htm"
+          "url": "https://www.ithome.com/1/044/664.htm"
         },
         {
-          "title": "微软收紧 Win11 驱动签名：2027 年下半年起须获 WHCP 认证",
-          "summary": "IT之家 12 月 19 日消息，微软于当地时间 12 月 18 日在官方博客发文，宣布将调整 Windows 驱动程序的签名与认证要求。 从 2027 年下半年开始，所有面向零售版 Windows 设备发布的正式驱动程序，都必须通过硬件实验室工具包（HLK）测试，并获得 Windows 硬件兼容性",
-          "source": "公开新闻源",
-          "date": "2026-12-19 11:16",
+          "title": "近一周76只个股获机构调研 机器人概念股、千亿市值AI硬件龙头均获调研",
+          "summary": "近一周（12月12日至18日），有76只个股获机构调研，其中20股获得10家及以上机构调研。东微半导获调研的机构数量最多，有68家机构参与调研，包括23家证券公司、16家基金、5家保险机构等。海伦哲、欧克科技、亿道信息等机器人概念股近期均获得机构调研。值得一提的是，天孚通信、沪电股份、深南电路等3只",
+          "source": "36氪",
+          "date": "2026-12-20 00:50",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/590.htm"
+          "url": "https://36kr.com/newsflashes/4119851931963392?f=rss"
         },
         {
-          "title": "摩根士丹利：Anthropic 约 76% 算力用于训练、研发等，为其提供算力的谷歌仅 40%",
-          "summary": "IT之家 12 月 19 日消息，摩根士丹利分析师布莱恩 · 诺瓦克（Brian Nowak）及其团队在研报中表示，按 2026 年底预测口径， Anthropic 将其 76% 的算力投入到模型训练、研发及内部使用中 ；相比之下，Meta 的这一比例约为 64%，谷歌则为 40%。 根据预测，到 ",
+          "title": "Linux Mint 27 开始摆脱 GNOME 核心应用依赖：已替换终端 / 日历等五款 App，改用自主维护替代项目",
+          "summary": "IT之家 12 月 20 日消息，据外媒 XDA 报道，Linux Mint 27 将进一步摆脱对 GNOME 核心应用的依赖，转而提供由社区自行开发和维护的替代软件，此举旨在解决 GNOME 应用与 Linux Mint 默认 Cinnamon 桌面环境在界面风格、主题适配及软件维护方面长期存在的",
           "source": "公开新闻源",
-          "date": "2026-12-19 10:59",
+          "date": "2026-12-20 00:28",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/044/588.htm"
+          "url": "https://www.ithome.com/1/044/657.htm"
         },
         {
-          "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
-          "summary": "12-19 18:09 发布 · 由「钛媒体」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-19 10:09",
+          "title": "美国在线券商罗宾汉将智能体交易功能接入ChatGPT、Grok等平台",
+          "summary": "当地时间12月17日，美国在线券商罗宾汉（Robinhood）宣布推出智能体交易服务，用户可通过其Muse连接器及ChatGPT、Grok Bot插件，将AI智能体接入罗宾汉交易MCP服务器，用于资产研究、投资组合分析及提出或执行交易。通过Muse和ChatGPT进行的智能体交易目前均需人工批准，G",
+          "source": "36氪",
+          "date": "2026-12-20 00:28",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.tmtpost.com/8246373.html"
+          "url": "https://36kr.com/newsflashes/4119830466810118?f=rss"
         },
         {
           "title": "国家知识产权局 · 审查指南与政策口径",
