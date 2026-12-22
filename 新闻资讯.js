@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-23 01:47（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-23 06:38（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-23 01:47",
-  "generatedAt": "2026-12-22T17:47:44.810Z",
-  "stale": true,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-23 01:47（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "updated": "2026-12-23 06:38",
+  "generatedAt": "2026-12-22T22:38:17.917Z",
+  "stale": false,
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-23 06:38（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -108,7 +108,7 @@ window.WB_NEWS = {
       "icon": "📊",
       "cadence": "30 分钟",
       "desc": "大盘数据与爆款车型，直接决定竞品灯具该拆谁、项目资源往哪投。",
-      "fresh": 5,
+      "fresh": 6,
       "items": [
         {
           "title": "专家倡议动力电池“谁定义、谁兜底”，车企应承担最终质量责任",
@@ -131,6 +131,16 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/045/959.htm"
         },
         {
+          "title": "征程®6生态版图再拓宽！地平线携手象形机器人打造通用型低速无人车平台",
+          "summary": "2026地平线技术生态大会期间，低速自动驾驶技术生态平台象形机器人与地平线正式签署战略合作协议。双方将结合各自在低速自动驾驶与车规级计算领域的长期积累，基于地平线征程®6系列芯片，共同推进L4级低速无人车平台升级，加快低速无人车在多类场景的规模化商业应用。 “算力底座+全栈算法”深度协同，单颗芯片实",
+          "source": "公开新闻源",
+          "date": "2026-12-22 13:35",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.leiphone.com/category/transportation/IUmCh0dlkhEQjEeU.html"
+        },
+        {
           "title": "热门中概股美股盘前多数下跌，阿里巴巴跌超2%",
           "summary": "36氪获悉，热门中概股美股盘前多数下跌，截至发稿，爱奇艺跌超4%，阿里巴巴跌超2%，哔哩哔哩、小鹏集团、蔚来跌超1%，理想汽车跌0.89%；网易涨0.49%，京东涨0.46%。",
           "source": "36氪",
@@ -151,14 +161,14 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/045/903.htm"
         },
         {
-          "title": "装了啥：少数派编辑部的年度应用",
-          "summary": "按：2026年即将结束，各家应用商店的年度应用也已公布。和「官方」的榜单相比，少数派编辑部成员在过去的一年里的「年度最佳应用」有什么不同？我们在编辑部里做了一番征集，以下是我们收到的答案，希望也能给你 ... 查看全文 本文为会员文章，出自 《单篇文章》 ，订阅后可阅读全文。",
+          "title": "专题圆桌：从「尝鲜」到「常用」，智驾普惠破局之道",
+          "summary": "主持人：今天下午聊了很多技术的细节，但是技术的价值终究要回到真实的出行里。现在智能驾驶早就过了少数人尝鲜的阶段，更多的是要让它进入大众出行的市场，让更多的车主用得起、用得顺手，更用得安心。这绝对不是单一环节的突破，需要的是产业上下的携手破局。 所以接下来，进入今天下午的第一场圆桌对话：从“尝鲜”到“",
           "source": "公开新闻源",
-          "date": "2026-12-19 07:59",
+          "date": "2026-12-22 07:31",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://sspai.com/prime/story/zhuanglesha-261219"
+          "url": "https://www.leiphone.com/category/transportation/lTX9hay4bOcrCxQx.html"
         },
         {
           "title": "懂车帝销量榜 · 按级别 / 能源形式查月度零售",
@@ -368,29 +378,17 @@ window.WB_NEWS = {
       "icon": "🧪",
       "cadence": "30 分钟",
       "desc": "Moldflow / Ansys / 3DEXPERIENCE 的版本更新与方法实践，关联注塑、结构与光学仿真。",
-      "fresh": 0,
+      "fresh": 1,
       "items": [
         {
-          "title": "SIMULIA R2026x FD03：注塑工程师角色支持 8–32 核并行",
-          "summary": "单任务可用令牌调用 8–32 CPU 核并并行跑多项仿真；新增局部 CVM 网格控制，可针对面、边、顶点定向加密，多相流支持继承已有结果做初始场。结构侧引入 GPU 显式动力学、默认开启欠约束检测。灯壳胶槽与厚壁光导的局部加密，能直接提升熔接痕与缩痕的预测精度。",
-          "source": "达索系统 / 智诚科技中文解读",
-          "date": "2026-07",
+          "title": "地平线苏治中：如何做好端侧具身智能",
+          "summary": "苏治中： 谢谢主持人的介绍，非常欢迎大家来到地平线技术生态大会。我们已经花了一天半的时间去介绍地平线和合作伙伴在汽车领域的进展，现在让我们正式进入具身智能的世界。 我是地平线研究院副院长、机器人实验室主任，苏治中。今天我分享的题目是《如何做好具身智能》。这个话题好像有点太大了，那我们把它收敛到端侧。",
+          "source": "公开新闻源",
+          "date": "2026-12-22 09:14",
           "tag": "动态",
           "hot": true,
-          "url": "https://www.ict.com.cn/SIMULIA/5628.html",
-          "live": false,
-          "stale": true
-        },
-        {
-          "title": "R2026x FD04：生成式虚拟孪生与可验证的代理模型",
-          "summary": "用机器学习基于高保真物理数据训练 Virtual Twin 行为模型，支持把预测结果与留白设计点的 FEA 结果对照验证、分析训练空间覆盖均匀性；新增子模型、分析步骤交互重排与 4K 云结果可视化。适合把反复跑的灯壳翘曲、热变形工况固化成秒级代理模型。",
-          "source": "达索系统 · SIMULIA 新版本说明",
-          "date": "2026",
-          "tag": "动态",
-          "hot": false,
-          "url": "https://akamai.3ds.com/products/simulia/3dexperience-simulia/latest-release",
-          "live": false,
-          "stale": true
+          "live": true,
+          "url": "https://www.leiphone.com/category/robot/HFTWw84IfNXUhSkg.html"
         },
         {
           "title": "Autodesk Moldflow · 官方帮助与新功能",
@@ -398,10 +396,9 @@ window.WB_NEWS = {
           "source": "Autodesk Help",
           "date": "",
           "tag": "关注",
-          "hot": true,
+          "hot": false,
           "url": "https://help.autodesk.com/view/MFIA/2026/ENU/",
-          "live": false,
-          "stale": true
+          "live": false
         },
         {
           "title": "Ansys 官方博客 · 结构强度 / 模态 / 热-结构耦合",
@@ -411,19 +408,7 @@ window.WB_NEWS = {
           "tag": "关注",
           "hot": false,
           "url": "https://www.ansys.com/blog",
-          "live": false,
-          "stale": true
-        },
-        {
-          "title": "Ansys Speos · 车灯光学仿真",
-          "summary": "配光、光导、面罩散射与杂散光/炫光分析，支持与 CAD 联动并对照法规配光屏评测。做光导齿形与面罩纹理方案时，把 Moldflow 的成型结果（缩痕、双折射）带入光学模型，比按理想几何算更接近实件表现。",
-          "source": "Ansys Optics",
-          "date": "",
-          "tag": "关注",
-          "hot": true,
-          "url": "https://www.ansys.com/products/optics/ansys-speos",
-          "live": false,
-          "stale": true
+          "live": false
         }
       ]
     },
@@ -433,7 +418,7 @@ window.WB_NEWS = {
       "icon": "📐",
       "cadence": "30 分钟",
       "desc": "强标与型式认证是车灯方案的硬边界，冻结设计前必查。",
-      "fresh": 4,
+      "fresh": 5,
       "items": [
         {
           "title": "华为、中国电信、国盾量子完成量子与光网络融合空芯共纤工程验证：64.6km 光缆实现 24Tbps 传输",
@@ -476,6 +461,16 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/045/923.htm"
         },
         {
+          "title": "启鸣达人联席CEO李牧青：AI能给出标准答案，却未必是好的教育交互丨GAIR 2026",
+          "summary": "2026 年，12 月 18 日，第九届全球人工智能与机器人大会（GAIR）在深圳前海开幕。这场由雷峰网、AI 科技评论、GAIR 研究院联合主办的年度盛会，汇聚百余位院士专家与产业领军者，聚焦大模型落地真实场景的核心价值。 面对一群既是 AI 从业者、又可能是家长的听众，启鸣达人联席 CEO 李牧",
+          "source": "公开新闻源",
+          "date": "2026-12-22 06:01",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.leiphone.com/category/yanxishe/2gjWqMsPKRsOK7C4.html"
+        },
+        {
           "title": "国家标准全文公开系统 · 查现行有效版本",
           "summary": "按标准号检索 GB 强标全文、状态与实施日期。做灯具布置与配光方案时，第一步就是确认所用标准的版本与过渡期，别沿用旧项目模板里的老条款；征求意见稿与即将实施的标准也在这里看状态。",
           "source": "市场监管总局",
@@ -503,7 +498,7 @@ window.WB_NEWS = {
       "icon": "🔬",
       "cadence": "30 分钟",
       "desc": "灯壳胶槽、干燥密封、光导材料与注塑缺陷，是结构仿真最常见的失效来源。",
-      "fresh": 4,
+      "fresh": 6,
       "items": [
         {
           "title": "化学家将空气中的二氧化碳转变为可回收塑料",
@@ -544,6 +539,26 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/045/913.htm"
+        },
+        {
+          "title": "专题圆桌：产业生态携手，共探具身量产路径",
+          "summary": "骆轶航：这场圆桌谈量产。两天前我在深圳的一家手机公司，他们最近也在探讨要拥抱 AI，包括推出了一些很有意思的、类似于“机器人手机”的功能。 这家公司开了个内部研讨会，聊到他们的一些尝试，也聊到了现在的机器人公司。显而易见，他们有一个抱怨或看法：我们搞手机制造业这么多年了，在你们看来，机器人的制造根本",
+          "source": "公开新闻源",
+          "date": "2026-12-22 07:25",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.leiphone.com/category/transportation/AjJsGNKctFo84CNd.html"
+        },
+        {
+          "title": "20 小时 AI 迭代对标 20 年行业进展，逆矩阵发布自研芯片设计框架 PhysisSilicon",
+          "summary": "基于与多家芯片公司的合作，逆矩阵正式发布 PhysisSilicon，一套基于世界模型、面向半导体器件设计与仿真的递归自我改进（RSI）框架。在逆矩阵看来，世界模型的等号右边是物理AI，而非单单只是具身智能。 物理 AI 基座模型能够成为跨越不同物理场景的通用引擎。 从具身智能中的灵巧操作，到半导体",
+          "source": "公开新闻源",
+          "date": "2026-12-22 05:47",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.leiphone.com/category/yanxishe/SZZD10Ofzu3wQW1F.html"
         },
         {
           "title": "光导与面罩材料：PC / PMMA 的耐候、雾度与镀铝",
