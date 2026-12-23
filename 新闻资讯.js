@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-24 00:57（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-24 05:47（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-24 00:57",
-  "generatedAt": "2026-12-23T16:57:00.411Z",
+  "updated": "2026-12-24 05:47",
+  "generatedAt": "2026-12-23T21:47:54.643Z",
   "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-24 00:57（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-24 05:47（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -301,12 +301,22 @@ window.WB_NEWS = {
           "url": "https://www.ithome.com/1/046/607.htm"
         },
         {
+          "title": "我们开始像 AI 聊天机器人那样说话？",
+          "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.",
+          "source": "公开新闻源",
+          "date": "2026-12-23 16:10",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86242"
+        },
+        {
           "title": "索尼 PS5 越狱攻至 14.23 固件：最快 20 秒完成破解，lNino 已开源",
           "summary": "IT之家 12 月 23 日消息，索尼 PS5 主机越狱迎来最新进展。据 Videocardz 今日报道，开发者 BreadJS、Ascend 和 GK1899 发布了一款名为 ElNino 的 WebKit 漏洞利用工具，支持 PS5 固件 14.00、14.10、14.22 和 14.23。 演",
           "source": "公开新闻源",
           "date": "2026-12-23 15:59",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/046/604.htm"
         },
@@ -339,16 +349,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.solidot.org/story?sid=86241"
-        },
-        {
-          "title": "Kimi 取消老套餐周额度限制，同步为全体订阅用户重置一周额度",
-          "summary": "IT之家 12 月 23 日消息，在 Kimi 首款 Flash 模型 K3.2 Flash 上线次日，月之暗面发布《关于套餐额度调整的说明》，宣布取消 Kimi 老订阅套餐的周额度限制，并对所有订阅用户统一重置一周额度。 根据说明，调整包含三项内容。首先，取消老套餐的周额度限制，官方承认“对老套餐",
-          "source": "公开新闻源",
-          "date": "2026-12-23 15:15",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/046/596.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
@@ -441,7 +441,7 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”Emoji 表情",
+          "title": "华为鸿蒙 HarmonyOS 系统小彩蛋曝光，能看“遥遥领先”表情",
           "summary": "12-24 00:13 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
           "date": "2026-12-23 16:13",
@@ -621,6 +621,16 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "我们开始像 AI 聊天机器人那样说话？",
+          "summary": "马普人类发展研究所的研究人员想知道 AI 聊天机器人偏好的语言是否已渗透到了人类的日常交流中。他们因此转向一个能提供大量口语趋势的媒介——播客。他们分析了 ChatGPT 最常用的词汇——包括 delve、boast、showcase 和 meticulous 等——在过去十年发布的、总时长 73.",
+          "source": "公开新闻源",
+          "date": "2026-12-23 16:10",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86242"
+        },
+        {
           "title": "上汽奥迪 App 鸿蒙版上线华为应用市场，开启公测",
           "summary": "IT之家 12 月 23 日消息，上汽奥迪 App 鸿蒙公测版现已在华为应用市场（App Gallery）的应用尝鲜专区上架。该应用由上汽大众汽车有限公司开发， 版本号 1.0.0 ，大小为 216.9MB。 据介绍，上汽奥迪 App 是面向上汽奥迪客户，围绕客户全生命周期的主要交互工具，1.0 版",
           "source": "公开新闻源",
@@ -636,7 +646,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-23 13:26",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/046/573.htm"
         },
@@ -669,16 +679,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/046/558.htm"
-        },
-        {
-          "title": "ST远智：自12月25日起撤销其他风险警示",
-          "summary": "36氪获悉，ST远智公告，公司撤销其他风险警示的申请已获深交所审核同意。公司股票于12月24日停牌一天，12月25日起复牌并撤销其他风险警示，证券简称由“ST远智”变更为“远大智能”，股票交易的日涨跌幅仍为10%。",
-          "source": "36氪",
-          "date": "2026-12-23 11:39",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://36kr.com/newsflashes/4124737372082953?f=rss"
         },
         {
           "title": "国家知识产权局 · 审查指南与政策口径",
