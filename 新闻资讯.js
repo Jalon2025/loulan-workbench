@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-25 00:41（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-25 05:44（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-25 00:41",
-  "generatedAt": "2026-12-24T16:41:26.835Z",
+  "updated": "2026-12-25 05:44",
+  "generatedAt": "2026-12-24T21:44:35.945Z",
   "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-25 00:41（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-25 05:44（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -21,12 +21,32 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+          "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗",
+          "source": "公开新闻源",
+          "date": "2026-12-24 16:37",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/240.htm"
+        },
+        {
+          "title": "Anthropic 新模型拒绝回答数学问题",
+          "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型",
+          "source": "公开新闻源",
+          "date": "2026-12-24 16:22",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86251"
+        },
+        {
           "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
           "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度",
           "source": "公开新闻源",
           "date": "2026-12-24 16:17",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/239.htm"
         },
@@ -36,7 +56,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-24 16:05",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/238.htm"
         },
@@ -59,26 +79,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/236.htm"
-        },
-        {
-          "title": "摩托罗拉 Moto G88 手机曝光：骁龙 6 Gen 5 芯片、6.8 寸 144Hz 屏幕",
-          "summary": "IT之家 12 月 24 日消息，消息人士 Evan Blass 昨日在 X 平台发文，曝光摩托罗拉即将推出的 Moto G88 手机。 IT之家注意到，这款手机预计将提供深橄榄色、北极冰色两种配色，正面配备 6.8 英寸 AMOLED 屏幕，分辨率为 2800 × 1260，支持 144Hz 高刷",
-          "source": "公开新闻源",
-          "date": "2026-12-24 15:27",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/233.htm"
-        },
-        {
-          "title": "三星 Galaxy S24 系列国行版手机推送 One UI 9.0 大版本：盖乐世 AI 升级，三星健康换新",
-          "summary": "12-24 23:23 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-24 15:23",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/232.htm"
         },
         {
           "title": "工信部《道路机动车辆生产企业及产品公告》",
@@ -291,12 +291,32 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "砺算发布 30.0.2260.1155 显卡驱动：修复《白银之城》《影之刃零》《QQ 炫舞》《卡拉彼丘》等游戏问题",
+          "summary": "IT之家 12 月 25 日消息，砺算科技于 12 月 24 日发布了最新的 v30.0.2260.1155 显卡驱动，适用于 Windows 系统。 此次更新，控制面板新增风扇静音模式，并为 Win+G 录屏及远程桌面增加硬件编码支持。同时修复 OBS 特定 FPS 下花屏、PotPlayer 窗",
+          "source": "公开新闻源",
+          "date": "2026-12-24 16:37",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/240.htm"
+        },
+        {
+          "title": "Anthropic 新模型拒绝回答数学问题",
+          "summary": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型",
+          "source": "公开新闻源",
+          "date": "2026-12-24 16:22",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.solidot.org/story?sid=86251"
+        },
+        {
           "title": "高架飙车 189km/h？一男子为博流量使用 AI 合成视频被查",
           "summary": "IT之家 12 月 25 日消息，据央视新闻报道，近日，江苏淮安交警接到线索，一段“车辆在江苏淮安高架快速路上飙车”的视频，正在网络平台传播。接到举报后，民警立即对该视频开展研判核查。 经查，这段内容是视频发布者鲁某为博取网络流量，使用 AI 软件合成伪造的， 其虚构了在淮安高架快速路飙车、车速一度",
           "source": "公开新闻源",
           "date": "2026-12-24 16:17",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/239.htm"
         },
@@ -306,7 +326,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-24 15:55",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/237.htm"
         },
@@ -329,26 +349,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/236.htm"
-        },
-        {
-          "title": "苹果 OLED 版 iPad Air 被曝明年上半年推出，京东方据称拿下 11 英寸订单",
-          "summary": "IT之家 12 月 24 日消息，据韩媒 ZDNet Korea 昨天报道，京东方（BOE）近期已获得苹果批准， 开始为下一代 iPad Air（11 英寸）平板电脑量产 OLED 面板 。 IT之家从原报道获悉，苹果计划明年上半年推出 OLED 版 iPad Air，提供 11 英寸和 13 英寸",
-          "source": "公开新闻源",
-          "date": "2026-12-24 15:35",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/235.htm"
-        },
-        {
-          "title": "时区如何影响漏洞响应速度",
-          "summary": "12-24 23:30 发布 · 由「Solidot」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-24 15:30",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.solidot.org/story?sid=86248"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
