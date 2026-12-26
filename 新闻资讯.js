@@ -1,5 +1,5 @@
 /* 新闻资讯数据 · 个人工作台 —— 本文件由 GitHub Actions 自动生成，请勿手改
- * 生成时间：2026-12-26 05:25（北京时间）· 每 30 分钟更新一次
+ * 生成时间：2026-12-26 09:26（北京时间）· 每 30 分钟更新一次
  * 数据源：公开新闻 RSS，按 8 个板块关键词聚合；失败时保留上一版。
  * 维护方式：改 scripts/build-news.mjs 的 SECTIONS.queries 即可调整关键词。
  * 注意：本文件随 Pages 公开，禁止写入本机路径、账号等私密信息。
@@ -7,10 +7,10 @@
 window.WB_NEWS = {
   "v": 2,
   "live": true,
-  "updated": "2026-12-26 05:25",
-  "generatedAt": "2026-12-25T21:25:02.371Z",
-  "stale": false,
-  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-26 05:25（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
+  "updated": "2026-12-26 09:26",
+  "generatedAt": "2026-12-26T01:26:56.161Z",
+  "stale": true,
+  "lead": "云端每 30 分钟自动按板块关键词聚合公开新闻，最近生成于 2026-12-26 09:26（北京时间）。「实时」= 7 天内、「近期」= 30 天内、「回顾」= 更早；「关注」是长期有效的情报入口，点标题直达原文。",
   "sections": [
     {
       "id": "oem",
@@ -21,64 +21,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
-          "summary": "12-25 23:19 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
+          "title": "一枚多余的螺丝或导致电脑起火，惠普在英国召回两款 Chromebook 笔记本",
+          "summary": "IT之家 12 月 26 日消息，当地时间 23 日，惠普在英国宣布召回 HP Fortis G1m 和 HP Fortis Flip G1m 两款 Chromebook 笔记本电脑，原因是机内一枚未固定的螺丝可能引发火灾。 惠普在 12 月早些时候发布的声明中透露，生产过程中可能有 一枚多余的螺丝",
           "source": "公开新闻源",
-          "date": "2026-12-25 15:19",
+          "date": "2026-12-26 00:59",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/047/761.htm"
+          "url": "https://www.ithome.com/1/047/788.htm"
         },
         {
-          "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
-          "summary": "IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 18",
+          "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
+          "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发",
           "source": "公开新闻源",
-          "date": "2026-12-25 15:10",
+          "date": "2026-12-26 00:51",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/047/757.htm"
+          "url": "https://www.ithome.com/1/047/787.htm"
         },
         {
-          "title": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”",
-          "summary": "IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了",
+          "title": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务",
+          "summary": "IT之家 12 月 26 日消息，自当地时间 12 月 24 日晚起，法国民众无法在线缴纳罚款。 据法新社报道，法国内政部当晚通报，因疑似遭遇网络攻击，法国国家 违法行为自动处理署（ANTAI）的罚单在线支付服务将暂时关闭 。 法国内政部透露：“我们通过社交平台上的一则帖子获悉，有数据遭到泄露，发帖",
           "source": "公开新闻源",
-          "date": "2026-12-25 15:08",
+          "date": "2026-12-26 00:42",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/756.htm"
+          "url": "https://www.ithome.com/1/047/786.htm"
         },
         {
-          "title": "乘联分会崔东树：1-11 月中国汽车出口 1092 万辆增 49%，全年预计超 1200 万辆",
-          "summary": "IT之家 12 月 25 日消息，乘联分会秘书长崔东树发文表示：2026 年 1-11 月中国汽车实现出口 1092 万辆， 同比 2025 年同期增速 49% ，11 月中国汽车实现出口 119 万辆，同比增 46%，环比增 7%，总体走势总体较强， 全年预计超 1200 万辆。 文章称，今年的主",
+          "title": "微软回应：Win11 换掉 Win95 时代老组件，为何不能一个周末搞定",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称负责 Windows 与设备设计的微软副总裁马库斯 · 阿什（Marcus Ash）回应网友质疑， 解释了 Windows 11 系统换掉“95 时代”老组件为何不能一蹴而就。 该媒体",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:51",
+          "date": "2026-12-26 00:19",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/754.htm"
+          "url": "https://www.ithome.com/1/047/782.htm"
         },
         {
-          "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
-          "summary": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补",
+          "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+          "summary": "IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》将于近期从 Steam 商店下架，玩家可以在游戏下架前免费领取。IT之家附游戏商品页（ https://store.steampowered.com/app",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:21",
+          "date": "2026-12-26 00:17",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/750.htm"
+          "url": "https://www.ithome.com/1/047/781.htm"
         },
         {
-          "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
-          "summary": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属",
+          "title": "GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领",
+          "summary": "IT之家 12 月 26 日消息，GOG 现已开启奇幻点击冒险游戏《Memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，IT之家附游戏商品页（ https://www.gog.com/en/game/memoria ）。 《Memor",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:19",
+          "date": "2026-12-26 00:11",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/749.htm"
+          "url": "https://www.ithome.com/1/047/779.htm"
         },
         {
           "title": "工信部《道路机动车辆生产企业及产品公告》",
@@ -111,12 +111,32 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "SU7/N90/N70 拿下“销量第一”！雷军回顾 2026 小米汽车发展：这一年很忙，充实且有意义",
+          "summary": "IT之家 12 月 26 日消息，小米董事长兼 CEO 雷军昨日（12 月 25 日）发布长微博，回顾 2026 年小米汽车发展历程，并总结说：“这一年很忙，但充实且有意义”。 在今天发布的微博中，雷军还向各位粉丝问早安，并附上了一张黑河的天气截图。 在该微博中，雷军回顾了小米汽车 2026 年的发",
+          "source": "公开新闻源",
+          "date": "2026-12-26 00:51",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/787.htm"
+        },
+        {
+          "title": "IT早报 1226：雷军称小米 10 年内不造摩托车暂无造火箭计划；苹果 iPhone 20 Pro 四曲面盖板曝光；2026 国内十大科技新闻揭晓；柯洁谈 AI 焦虑...",
+          "summary": "“IT早报”时间，大家好，现在是 2026 年 12 月 26 日星期六，今天的重要科技资讯有： 1. 小米雷军：10 年之内不会造摩托车，目前也没有造火箭计划 小米创办人，董事长兼 CEO 雷军 12 月 25 日直播进行小米澎程 N70 Max 极寒天气下高速续航测试，在直播中回答了网友提问。>",
+          "source": "公开新闻源",
+          "date": "2026-12-25 23:28",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/773.htm"
+        },
+        {
           "title": "Solaris 11.4 将成为甲骨文唯一支持的版本",
           "summary": "甲骨文在 2017 年大幅削减了 Solaris 团队，将 Solaris v11.4 作为 Solaris 操作系统的最后一个大版本，之后采用持续交付模式（Continuous Delivery Model）每月释出 SRU 更新，其中包括补丁和更新的组件。Solaris 10 和 11.3 将支",
           "source": "公开新闻源",
           "date": "2026-12-25 14:59",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.solidot.org/story?sid=86257"
         },
@@ -126,7 +146,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-25 14:51",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/754.htm"
         },
@@ -149,26 +169,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://36kr.com/newsflashes/4127645601979145?f=rss"
-        },
-        {
-          "title": "行云科技：签订3.13亿元算力服务合同",
-          "summary": "36氪获悉，行云科技公告，公司与VK客户签署《算力服务合同》，向其提供算力服务，服务期限为每批次算力适配完成日起60个月，含税总金额3.13亿元，月服务费522万元。首批算力节点预计��2026年12月31日前交付，预计对公司2026年度经营业绩���构成重大影响。",
-          "source": "36氪",
-          "date": "2026-12-25 11:49",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://36kr.com/newsflashes/4127564934765056?f=rss"
-        },
-        {
-          "title": "英国实体媒介销量大幅增长",
-          "summary": "可能是消费者厌倦了在多个流媒体应用之间反复切换，实体媒介如 CD 和 DVD 的销量在英国出现了显著增长。乐施会（Oxfam）报告，截至 2026 年 12 月初的本财年 CD 销量比 2025/26 财年同期增长了 41%，比 2024/25 财年增长 47%；DVD 销量比去年增长 13%，比两",
-          "source": "公开新闻源",
-          "date": "2026-12-25 07:44",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.solidot.org/story?sid=86254"
         },
         {
           "title": "懂车帝销量榜 · 按级别 / 能源形式查月度零售",
@@ -201,64 +201,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "全球首创：我国全旋转近钻头导向系统研发成功，给钻头装上“方向盘”和“眼睛”",
-          "summary": "IT之家 12 月 25 日消息，中国石化今日宣布，近日，中国石化经纬公司自主研发的全旋转近钻头地质导向钻井系统原理样机在胜利基地顺利完成首次入井实钻试验。标志着 我国全旋转近钻头导向系统研发成功，实现“从 0 到 1”的重大突破 。 这意味着，在长期由少数国外公司主导的高端旋转导向领域， 我国有了",
+          "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+          "summary": "12-26 08:27 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
-          "date": "2026-12-25 15:08",
+          "date": "2026-12-26 00:27",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/047/756.htm"
+          "url": "https://www.ithome.com/1/047/784.htm"
         },
         {
-          "title": "完美世界旗下“88 完美邮箱”停运后续安排：靓号用户全额退款，自行导出数据",
-          "summary": "IT之家 12 月 25 日消息，完美世界旗下“88 完美邮箱”今日发布关于 88 完美邮箱停运后续安排的通知，针对用户主要关注的退款及邮箱数据导出问题进行了回应。 IT之家附原文如下： 尊敬的 88 完美邮箱用户： 自 88 完美邮箱发布停止运营公告以来，我们陆续收到了用户的诉求。针对用户主要关注",
+          "title": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元",
+          "summary": "IT之家 12 月 26 日消息，瓦尔基里 (Valkyrie) 旗下 VK M7 PRO 鼠标将于今天 20 点正式发售，可选洛基 / 梅林 / 迷雾 / 德古拉 / 赵芸 5 款外观，首发到手价均为 389 元。 京东 瓦尔基里（VALKYRIE）VK M7 PRO 鼠标 389 元 直达链接 ",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:08",
+          "date": "2026-12-26 00:23",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/047/748.htm"
+          "url": "https://www.ithome.com/1/047/783.htm"
         },
         {
-          "title": "阿维塔 T09 技术发布会定档 12 月 29 日，华为乾崑联合设计",
-          "summary": "IT之家 12 月 25 日消息，阿维塔今日宣布，阿维塔 T09 技术发布会将于 12 月 29 日 18:45 举行，预计将披露更多细节。 IT之家注意到，阿维塔 T09 概念版于今年 10 月 12 日迎来全球首秀。新车作为阿维塔与华为乾崑联合设计的首款高端旗舰车型，设计灵感源于 VISION ",
+          "title": "Steam 喜加一：农场生存游戏《Simple Farm》下架前免费领",
+          "summary": "IT之家 12 月 26 日消息，独立开发者 Charmeager 于 12 月 23 日宣布其早年制作的农场生存游戏《Simple Farm》将于近期从 Steam 商店下架，玩家可以在游戏下架前免费领取。IT之家附游戏商品页（ https://store.steampowered.com/app",
           "source": "公开新闻源",
-          "date": "2026-12-25 13:51",
+          "date": "2026-12-26 00:17",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/743.htm"
+          "url": "https://www.ithome.com/1/047/781.htm"
         },
         {
-          "title": "大摩：到2035年全球Robotaxi车队规模将达到约240万辆",
-          "summary": "摩根士丹利由Adam Jonas等分析师组成的具身智能研究团队发布的《2027年机器人年鉴》第三部分中指出，自动驾驶汽车的商业化进程正在加速，投资者尚未充分认识到特斯拉无人驾驶出租车(Robotaxi)业务的扩张速度及规模潜力。与此同时，脑机接口技术正逐步迈向商业化，人工智能与机器人技术的融合有望进",
-          "source": "36氪",
-          "date": "2026-12-25 12:59",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://36kr.com/newsflashes/4127647106980356?f=rss"
-        },
-        {
-          "title": "税务师考试状元被曝 AI 作弊后：韩国开启 528 项全面排查，284 万名考生中 8901 人进入核查名单",
-          "summary": "IT之家 12 月 25 日消息，据新华社今日报道，韩国政府对全国性国家资格考试开展 AI 作弊专项排查，在今年参加相关考试的 284 万名考生中，初步筛选出 8901 名需要进一步核查的人员。 韩国政府强调，这些人员目前只是被列为追加核查对象，并不意味着已经确认存在作弊行为。 据韩国《朝鲜日报》今",
+          "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+          "summary": "IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场 深远程度远超以往 的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。” 他提到，圣诞节的故",
           "source": "公开新闻源",
-          "date": "2026-12-25 12:39",
+          "date": "2026-12-26 00:12",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/733.htm"
+          "url": "https://www.ithome.com/1/047/780.htm"
         },
         {
-          "title": "京仪装备：拟投资约11.55亿元建设高端半导体设备产业化项目",
-          "summary": "36氪获悉，京仪装备公告，公司拟在北京经济技术开发区投资建设高端半导体设备产业化项目，项目总投资约11.55亿元(含土地出让金)，预计整体建设周期为4年，主要围绕高端半导体专用温控设备及半导体专用真空泵等产品进行产线布局。该事项已经公司第二届董事会第十五次会议审议通过，无需提交股东会审议。项目所涉土",
-          "source": "36氪",
-          "date": "2026-12-25 11:43",
+          "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+          "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子",
+          "source": "公开新闻源",
+          "date": "2026-12-25 23:20",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://36kr.com/newsflashes/4127564267444995?f=rss"
+          "url": "https://www.ithome.com/1/047/770.htm"
+        },
+        {
+          "title": "第三方开发者攻破索尼 PlayStation Portal 串流掌机最新 8.0.0 系统，成功获取 Root 权限",
+          "summary": "IT之家 12 月 26 日消息，第三方开发者 scanf 发文，称已攻破索尼 PlayStation Portal 串流掌机最新的 8.0.0 版本系统，成功获得设备 Root 权限。 参考 scanf 分享的照片，他已为自己的 PlayStation Portal 安装 Chrome、Steam",
+          "source": "公开新闻源",
+          "date": "2026-12-25 23:17",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/769.htm"
         },
         {
           "title": "中汽研 · 灯具检测、认证与评价口径",
@@ -291,64 +291,64 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
-          "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
-          "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能",
+          "title": "支付环节疑遭网络攻击，法国政府紧急暂停罚款在线缴纳服务",
+          "summary": "IT之家 12 月 26 日消息，自当地时间 12 月 24 日晚起，法国民众无法在线缴纳罚款。 据法新社报道，法国内政部当晚通报，因疑似遭遇网络攻击，法国国家 违法行为自动处理署（ANTAI）的罚单在线支付服务将暂时关闭 。 法国内政部透露：“我们通过社交平台上的一则帖子获悉，有数据遭到泄露，发帖",
           "source": "公开新闻源",
-          "date": "2026-12-25 15:25",
+          "date": "2026-12-26 00:42",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/047/762.htm"
+          "url": "https://www.ithome.com/1/047/786.htm"
         },
         {
-          "title": "消息称 iQOO16R 中屏性能旗舰 1 月登场，独家定制天玑 9600M 竞速版",
-          "summary": "IT之家 12 月 25 日消息，据博主 @数码闲聊站 今日爆料 iQOO16R 中屏性能旗舰 1 月节后登场，部分规格公布。 据其爆料，该机搭载 6.59 英寸 185Hz 中屏，内置 9100mAh 超大电池，同尺寸最大电池； 独家定制天玑 9600M 竞速版 + 独显芯片 Q，支持上百款 18",
+          "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+          "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度",
           "source": "公开新闻源",
-          "date": "2026-12-25 15:10",
+          "date": "2026-12-26 00:31",
           "tag": "动态",
           "hot": true,
           "live": true,
-          "url": "https://www.ithome.com/1/047/757.htm"
+          "url": "https://www.ithome.com/1/047/785.htm"
         },
         {
-          "title": "Perplexity 向付费用户赠送约 1000 美元编程智能体额度，2027 年 1 月 2 日到期",
-          "summary": "IT之家 12 月 25 日消息，Perplexity 面向付费用户推出假期限时赠送活动，为其编程智能体提供 10 万点额外额度，价值约 1,000 美元 （IT之家注：现汇率约合 6,689 元人民币） 。 这部分额度独立于用户常规套餐额度之外，不会占用原有套餐权益，并将于 2027 年 1 月 ",
+          "title": "微软回应：Win11 换掉 Win95 时代老组件，为何不能一个周末搞定",
+          "summary": "IT之家 12 月 26 日消息，科技媒体 Windows Latest 今天（12 月 26 日）发布博文，报道称负责 Windows 与设备设计的微软副总裁马库斯 · 阿什（Marcus Ash）回应网友质疑， 解释了 Windows 11 系统换掉“95 时代”老组件为何不能一蹴而就。 该媒体",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:46",
+          "date": "2026-12-26 00:19",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/753.htm"
+          "url": "https://www.ithome.com/1/047/782.htm"
         },
         {
-          "title": "蔚来乐道 L70 新谍照曝光，有望采用全新设计语言",
-          "summary": "IT之家 12 月 25 日消息，博主 @SugarDesign 今日分享了两张蔚来乐道 L70 新谍照，有望采用全新设计语言。 IT之家注意到，这款新车依旧为 SUV 序列，车顶配备激光雷达，预计将支持高阶辅助驾驶。目前蔚来旗下乐道品牌已经推出 L60、L80、L90 等车型，乐道 L70 将填补",
+          "title": "英国国王查尔斯圣诞致辞谈 AI：技术之火绝不能盖过人性之光",
+          "summary": "IT之家 12 月 26 日消息，据《商业内幕》今天（26 日）凌晨报道，英国国王查尔斯三世今年首次在格洛斯特郡的私人住所预录年度圣诞致辞。他在致辞中指出，新技术有望给世界带来一场 深远程度远超以往 的变革。“新技术的潜力几乎无穷无尽，既能带来巨大的福祉，也可能造成极大的危害。” 他提到，圣诞节的故",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:21",
+          "date": "2026-12-26 00:12",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/750.htm"
+          "url": "https://www.ithome.com/1/047/780.htm"
         },
         {
-          "title": "Rust 1.101.0 发布：支持按函数配置优化策略，Cargo 新增路径清理功能",
-          "summary": "IT之家 12 月 25 日消息，Rust 基金会于当地时间 12 月 24 日发布了 Rust 1.101.0 稳定版，为这款编程语言带来函数级可配置优化功能，并对 Cargo 的默认编译配置、路径清理和 Git 依赖拉取方式等作出更新。 本次更新最受关注的变化是稳定了 #[optimize] 属",
+          "title": "GOG 喜加一：奇幻风格点击冒险游戏《Memoria》免费领",
+          "summary": "IT之家 12 月 26 日消息，GOG 现已开启奇幻点击冒险游戏《Memoria》免费领取“喜加一”活动，玩家可以在北京时间 2026 年 12 月 28 日 22:00 前免费领取，IT之家附游戏商品页（ https://www.gog.com/en/game/memoria ）。 《Memor",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:19",
+          "date": "2026-12-26 00:11",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/749.htm"
+          "url": "https://www.ithome.com/1/047/779.htm"
         },
         {
-          "title": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单",
-          "summary": "IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。 该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放",
+          "title": "独立开发者打造 Neushade 引擎，RTX 4070 跑出 60FPS 神经路径追踪",
+          "summary": "IT之家 12 月 26 日消息，随着神经渲染在游戏行业的热度不断攀升， 独立游戏开发商 FrostPunchGames 展示了一款名为 Neushade 的实验性游戏引擎。 据开发者介绍，该引擎从零开始构建，核心围绕微型神经网络（Tiny Neural Networks），可在 NVIDIA Ge",
           "source": "公开新闻源",
-          "date": "2026-12-25 14:02",
+          "date": "2026-12-26 00:05",
           "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/745.htm"
+          "url": "https://www.ithome.com/1/047/778.htm"
         },
         {
           "title": "机器之心 · 模型与工程化进展",
@@ -378,27 +378,29 @@ window.WB_NEWS = {
       "icon": "🧪",
       "cadence": "30 分钟",
       "desc": "Moldflow / Ansys / 3DEXPERIENCE 的版本更新与方法实践，关联注塑、结构与光学仿真。",
-      "fresh": 2,
+      "fresh": 0,
       "items": [
         {
-          "title": "JSAUX 公布 Steam Machine 替换前板，可为 Steam Controller 磁吸充电",
-          "summary": "IT之家 12 月 25 日消息，JSAUX（几硕）近日公布了其为 Valve 游戏主机 Steam Machine 开发的又一款替换前面板 Chargeplate。 该组件是 Steam Controller 手柄控制器的磁吸充电“底”座 ，可脱离 Steam Machine 独立使用。 IT之家",
-          "source": "公开新闻源",
-          "date": "2026-12-25 09:51",
+          "title": "SIMULIA R2026x FD03：注塑工程师角色支持 8–32 核并行",
+          "summary": "单任务可用令牌调用 8–32 CPU 核并并行跑多项仿真；新增局部 CVM 网格控制，可针对面、边、顶点定向加密，多相流支持继承已有结果做初始场。结构侧引入 GPU 显式动力学、默认开启欠约束检测。灯壳胶槽与厚壁光导的局部加密，能直接提升熔接痕与缩痕的预测精度。",
+          "source": "达索系统 / 智诚科技中文解读",
+          "date": "2026-07",
           "tag": "动态",
           "hot": true,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/642.htm"
+          "url": "https://www.ict.com.cn/SIMULIA/5628.html",
+          "live": false,
+          "stale": true
         },
         {
-          "title": "国家算力互联互通科研行业节点在成都启动建设，将实现科研算力资源跨区域、跨机构、跨架构高效互联",
-          "summary": "12-25 17:23 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-25 09:23",
+          "title": "R2026x FD04：生成式虚拟孪生与可验证的代理模型",
+          "summary": "用机器学习基于高保真物理数据训练 Virtual Twin 行为模型，支持把预测结果与留白设计点的 FEA 结果对照验证、分析训练空间覆盖均匀性；新增子模型、分析步骤交互重排与 4K 云结果可视化。适合把反复跑的灯壳翘曲、热变形工况固化成秒级代理模型。",
+          "source": "达索系统 · SIMULIA 新版本说明",
+          "date": "2026",
           "tag": "动态",
-          "hot": true,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/612.htm"
+          "hot": false,
+          "url": "https://akamai.3ds.com/products/simulia/3dexperience-simulia/latest-release",
+          "live": false,
+          "stale": true
         },
         {
           "title": "Autodesk Moldflow · 官方帮助与新功能",
@@ -406,9 +408,10 @@ window.WB_NEWS = {
           "source": "Autodesk Help",
           "date": "",
           "tag": "关注",
-          "hot": false,
+          "hot": true,
           "url": "https://help.autodesk.com/view/MFIA/2026/ENU/",
-          "live": false
+          "live": false,
+          "stale": true
         },
         {
           "title": "Ansys 官方博客 · 结构强度 / 模态 / 热-结构耦合",
@@ -418,7 +421,19 @@ window.WB_NEWS = {
           "tag": "关注",
           "hot": false,
           "url": "https://www.ansys.com/blog",
-          "live": false
+          "live": false,
+          "stale": true
+        },
+        {
+          "title": "Ansys Speos · 车灯光学仿真",
+          "summary": "配光、光导、面罩散射与杂散光/炫光分析，支持与 CAD 联动并对照法规配光屏评测。做光导齿形与面罩纹理方案时，把 Moldflow 的成型结果（缩痕、双折射）带入光学模型，比按理想几何算更接近实件表现。",
+          "source": "Ansys Optics",
+          "date": "",
+          "tag": "关注",
+          "hot": true,
+          "url": "https://www.ansys.com/products/optics/ansys-speos",
+          "live": false,
+          "stale": true
         }
       ]
     },
@@ -428,15 +443,35 @@ window.WB_NEWS = {
       "icon": "📐",
       "cadence": "30 分钟",
       "desc": "强标与型式认证是车灯方案的硬边界，冻结设计前必查。",
-      "fresh": 5,
+      "fresh": 6,
       "items": [
+        {
+          "title": "用户反馈其三星 980 PRO SSD 暴毙：寿命只用标称 21.5%，健康度变 0%",
+          "summary": "IT之家 12 月 26 日消息，网友 u/Braynless 昨日（12 月 25 日）在 Reddit 社区发帖，反馈其 1TB 三星 980 PRO 固态硬盘的健康度突然降至 0%，Windows 系统随即弹出硬盘故障警告。 根据帖子内容，该硬盘的累计主机写入量为 129,361GB，运行温度",
+          "source": "公开新闻源",
+          "date": "2026-12-26 00:31",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/785.htm"
+        },
+        {
+          "title": "Electrify America 明年将在美国纽约开设室内旗舰充电站，并推出 800kW 新一代充电桩",
+          "summary": "12-26 06:43 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
+          "source": "公开新闻源",
+          "date": "2026-12-25 22:43",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/764.htm"
+        },
         {
           "title": "七彩虹 iGame X870E VULCAN X OC V14 主板上市，3999 元持平白“火神”",
           "summary": "12-25 23:19 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
           "source": "公开新闻源",
           "date": "2026-12-25 15:19",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/761.htm"
         },
@@ -446,19 +481,9 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-25 14:54",
           "tag": "动态",
-          "hot": true,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/755.htm"
-        },
-        {
-          "title": "七彩虹推出战斧 B850M-PLUS S WIFI7 V15 主板：强化供电，升级 M.2，提供快拆",
-          "summary": "IT之家 12 月 25 日消息，七彩虹 (Colorful) 今日宣布推出 BATTLE-AX 战斧 B850M-PLUS S WIFI7 V15 主板。这是对此前的 V14“超级黑刃” 的小幅改款，整体 PCB 设计大致相同。 相较之前型号，BATTLE-AX B850M-PLUS S WIFI",
-          "source": "公开新闻源",
-          "date": "2026-12-25 10:10",
-          "tag": "动态",
           "hot": false,
           "live": true,
-          "url": "https://www.ithome.com/1/047/660.htm"
+          "url": "https://www.ithome.com/1/047/755.htm"
         },
         {
           "title": "荷兰禁售 Meta 智能眼镜",
@@ -511,12 +536,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "VGN 周听 Turbo 头戴式耳机发售：53mm 动圈、2000mAh 电池，配三合一 RGB 底座，399 元",
+          "summary": "12-26 08:27 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
+          "source": "公开新闻源",
+          "date": "2026-12-26 00:27",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/784.htm"
+        },
+        {
+          "title": "瓦尔基里 VK M7 PRO 鼠标发售：机械微动-TMR 传感器双触发、PAW3955 传感器，389 元",
+          "summary": "IT之家 12 月 26 日消息，瓦尔基里 (Valkyrie) 旗下 VK M7 PRO 鼠标将于今天 20 点正式发售，可选洛基 / 梅林 / 迷雾 / 德古拉 / 赵芸 5 款外观，首发到手价均为 389 元。 京东 瓦尔基里（VALKYRIE）VK M7 PRO 鼠标 389 元 直达链接 ",
+          "source": "公开新闻源",
+          "date": "2026-12-26 00:23",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/783.htm"
+        },
+        {
+          "title": "粉丝联合游戏原开发者，为 1999 年的《乐高赛车》复刻项目新增 4 条全新赛道",
+          "summary": "IT之家 12 月 26 日消息，第三方开发者 Navigator Sharp 联合原游戏制作者，为《乐高赛车（Lego Racers）》开发了一款重制版作品《Step On It》，并为其带来了 4 条全新赛道。 公开信息显示，原版《Lego Racers》于 1999 年推出，《Lego Rac",
+          "source": "公开新闻源",
+          "date": "2026-12-25 23:07",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/768.htm"
+        },
+        {
           "title": "全球最小圣诞树问世：39 个原子大小，人类头发直径的五万分之一",
           "summary": "IT之家 12 月 25 日消息，科技媒体 newatlas 今天（12 月 25 日）发布博文，报道称国际科研团队用 39 个碳原子， 构建出全球最小的圣诞树，将其命名为 Christmascene，从底部到顶端只有 1.3 纳米。 IT之家援引博文介绍，Christmascene 由四家机构联合",
           "source": "公开新闻源",
           "date": "2026-12-25 14:06",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/747.htm"
         },
@@ -526,7 +581,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-25 12:12",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/731.htm"
         },
@@ -539,36 +594,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://36kr.com/newsflashes/4127591717378566?f=rss"
-        },
-        {
-          "title": "科学家研发自供电纱布：无需电池也能促进伤口愈合，小鼠伤口再上皮化时间由 14 天缩短至 8 天",
-          "summary": "IT之家 12 月 25 日消息，美国威斯康星大学麦迪逊分校研究团队联合开发出一种新型电刺激纱布。这种纱布能够将人体呼吸、心跳和肌肉运动产生的微小机械形变转化为电信号，在不使用电池或外接电源的情况下，为伤口提供持续电刺激。 在动物实验中，使用这种新型纱布后，伤口表皮再生速度明显加快，约 8 天即可完",
-          "source": "公开新闻源",
-          "date": "2026-12-25 12:02",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/728.htm"
-        },
-        {
-          "title": "REDMI Note 18 Pro Max 体验：“小金刚”再临，续航表现强劲",
-          "summary": "12-25 18:46 发布 · 由「IT之家」关键词自动聚合，点标题看原文全文",
-          "source": "公开新闻源",
-          "date": "2026-12-25 10:46",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/668.htm"
-        },
-        {
-          "title": "广汽集团：已实现 60Ah 以上大容量全固态软包电芯连续制备",
-          "summary": "IT之家 12 月 25 日消息，有投资者近日在互动平台向广汽集团提问，公司此前计划自研全固态电池将于 2026 年年底小批量装车，目前尚未见到相关信息披露。请问项目当前具体进展如何？ 12 月 25 日，广汽集团回答表示， 已实现 60Ah 以上大容量全固态软包电芯连续制备 ，容量、快充、循环指标",
-          "source": "公开新闻源",
-          "date": "2026-12-25 10:24",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/663.htm"
         },
         {
           "title": "光导与面罩材料：PC / PMMA 的耐候、雾度与镀铝",
@@ -601,12 +626,42 @@ window.WB_NEWS = {
       "fresh": 6,
       "items": [
         {
+          "title": "每天必须干 16 小时活，英初创公司 Humanoid 人形机器人将到德国“进厂打工”",
+          "summary": "IT之家 12 月 26 日消息，据路透社 23 日报道，下月起，英国初创公司 Humanoid 的人形机器人将走进汽车零部件供应商舍弗勒在德国的两座工厂，接受为期 3 至 6 个月的考验， 每天必须稳定运行 16 小时 。 Humanoid 的工业版机器人戴着黑色面罩，双手形似爪子，移动靠的是轮子",
+          "source": "公开新闻源",
+          "date": "2026-12-25 23:20",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/770.htm"
+        },
+        {
+          "title": "Take-Two 注册 SixM 商标，有望暗示《GTA 6 Online》功能朝向 RP 角色扮演化发展",
+          "summary": "IT之家 12 月 26 日消息，据消息源 Tex2 透露，Take-Two 现已在英美注册“SixM”商标，其中英国方面的商标申请于当地时间 12 月 21 日提交，美国方面的文件则于 12 月 23 日出现。 目前，业界基于非官方《GTA 6》PC 移植版本已经打造多个名为 SixM 的角色扮演",
+          "source": "公开新闻源",
+          "date": "2026-12-25 22:55",
+          "tag": "动态",
+          "hot": true,
+          "live": true,
+          "url": "https://www.ithome.com/1/047/766.htm"
+        },
+        {
+          "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+          "summary": "12-26 00:13 发布 · 由「钛媒体」关键词自动聚合，点标题看原文全文",
+          "source": "公开新闻源",
+          "date": "2026-12-25 16:13",
+          "tag": "动态",
+          "hot": false,
+          "live": true,
+          "url": "https://www.tmtpost.com/8253796.html"
+        },
+        {
           "title": "AI 数据中心扩张引发争议：日本印西市数据中心遭居民起诉，距离公寓楼仅 11 米",
           "summary": "IT之家 12 月 25 日消息，据路透社 11 月 25 日报道，日本千叶县印西市一座正在建设的数据中心引发周边居民反对。 由于项目建筑高度约 52 米，距离附近住宅楼仅约 11 米，居民担心其影响居住环境，并已对项目审批机构 Japan ERI 提起诉讼，要求将其归类为工厂而非办公建筑（工厂不能",
           "source": "公开新闻源",
           "date": "2026-12-25 15:25",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/762.htm"
         },
@@ -616,7 +671,7 @@ window.WB_NEWS = {
           "source": "公开新闻源",
           "date": "2026-12-25 15:09",
           "tag": "动态",
-          "hot": true,
+          "hot": false,
           "live": true,
           "url": "https://www.solidot.org/story?sid=86258"
         },
@@ -629,36 +684,6 @@ window.WB_NEWS = {
           "hot": false,
           "live": true,
           "url": "https://www.ithome.com/1/047/753.htm"
-        },
-        {
-          "title": "Spotify 正开发曲库清理工具：一键找出多年没听的歌，支持识别空白、重复及闲置歌单",
-          "summary": "IT之家 12 月 25 日消息，Android Authority 昨日对 Spotify 安卓版 9.2.14.1973 应用解包发现，Spotify 正在开发一项名为 Library Doctor（曲库医生）的新功能。 该功能能够扫描用户的播放列表，帮助用户清理音乐库中的闲置、空白及重复的播放",
-          "source": "公开新闻源",
-          "date": "2026-12-25 14:02",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/745.htm"
-        },
-        {
-          "title": "京东宣布上线行业首个 Computer Use 语音支付，用户开口说句话就能完成支付",
-          "summary": "IT之家 12 月 25 日消息，12 月 25 日，京东宣布 PC 端（IT之家注：官方演示为 PC 网页端）上线语音支付功能， 行业首个面向 AI 操作电脑（Computer Use）场景的语音支付功能落地 。用户只需开口说句话，就能轻松完成支付。 官方表示，在 AI 协助用户选定商品并进入收银",
-          "source": "公开新闻源",
-          "date": "2026-12-25 13:20",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://www.ithome.com/1/047/739.htm"
-        },
-        {
-          "title": "京东上线行业首个Computer Use语音支付",
-          "summary": "12月25日，京东PC端上线语音支付功能，意味着行业首个面向AI操作电脑（Computer Use）场景的语音支付功能落地。用户可按提示进行语音确认，经声纹核验及风控检查后完成付款。用户无需手动输入支付密码，同时保留每笔付款的确认权，保障资金安全。已接入京东收银台的商家可一键升级开通语音支付；新商家",
-          "source": "36氪",
-          "date": "2026-12-25 13:00",
-          "tag": "动态",
-          "hot": false,
-          "live": true,
-          "url": "https://36kr.com/newsflashes/4127570968451846?f=rss"
         },
         {
           "title": "国家知识产权局 · 审查指南与政策口径",
